@@ -1,38 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="greeting_morning">Good morning</string>
-    <string name="greeting_afternoon">Good afternoon</string>
-    <string name="greeting_evening">Good evening</string>
-    <string name="greeting_night">Hello, night owl</string>
-    <string name="today_summary_clear">You\'re all clear</string>
-    <plurals name="today_summary_left">
-        <item quantity="one">%d task left</item>
-        <item quantity="other">%d tasks left</item>
-    </plurals>
-    <plurals name="today_summary_done">
-        <item quantity="one">%d done</item>
-        <item quantity="other">%d done</item>
-    </plurals>
-    <plurals name="today_routines_left">
-        <item quantity="one">%d routine to finish</item>
-        <item quantity="other">%d routines to finish</item>
-    </plurals>
-    <string name="today_move_to_today">Move to today</string>
-    <string name="today_empty_title">Nothing planned for today</string>
-    <string name="today_empty_message">Enjoy the calm, or add a task with the button below.</string>
-    <string name="today_all_done_title">All done for today</string>
-    <string name="today_all_done_message">Nice work. Everything due today is finished.</string>
-    <string name="today_nothing_else">Nothing else due today.</string>
-    <string name="today_upcoming_reminders">Upcoming reminders</string>
-    <string name="today_see_all">See all</string>
-    <string name="today_completed_today">Completed today</string>
-    <string name="today_routine_done">Done for today</string>
-    <string name="today_notifications_off">Notifications are off, so reminders can\'t alert you.</string>
-    <string name="today_notifications_fix">Fix</string>
-    <string name="action_expand">Expand</string>
-    <string name="action_collapse">Collapse</string>
-    <plurals name="today_keep_streak">
-        <item quantity="one">%1$d step to keep your %2$d-day streak</item>
-        <item quantity="other">%1$d steps to keep your %2$d-day streak</item>
-    </plurals>
+    <string name="greeting_morning">Buen día</string>
+    <string name="greeting_afternoon">Buenas tardes</string>
+    <string name="greeting_evening">Buenas noches</string>
+    <string name="greeting_night">Qué lindo verte despierto</string>
+    <string name="today_summary_clear">Por hoy, ya está todo al día</string>
+    <plurals name="today_summary_left"><item quantity="one">Queda %d tarea</item><item quantity="other">Quedan %d tareas</item></plurals>
+    <plurals name="today_summary_done"><item quantity="one">%d hecha</item><item quantity="other">%d hechas</item></plurals>
+    <plurals name="today_routines_left"><item quantity="one">%d rutina por hacer</item><item quantity="other">%d rutinas por hacer</item></plurals>
+    <string name="today_move_to_today">Pasar a hoy</string>
+    <string name="today_empty_title">Hoy está despejado</string>
+    <string name="today_empty_message">Podés disfrutar la calma o sumar una tarea con el botón de abajo.</string>
+    <string name="today_all_done_title">Terminaste por hoy</string>
+    <string name="today_all_done_message">Bien ahí. Ya completaste todo lo que tenías para hoy.</string>
+    <string name="today_nothing_else">No hay nada más para hoy.</string>
+    <string name="today_upcoming_reminders">Próximos recordatorios</string>
+    <string name="today_see_all">Ver todos</string>
+    <string name="today_completed_today">Completadas hoy</string>
+    <string name="today_routine_done">Lista por hoy</string>
+    <string name="today_notifications_off">Los avisos están desactivados; los recordatorios no van a sonar.</string>
+    <string name="today_notifications_fix">Activar</string>
+    <string name="today_hero_title">Un paso a la vez</string>
+    <string name="today_hero_subtitle">No hace falta resolver todo ahora. Empezá por lo que sigue.</string>
+    <string name="action_expand">Expandir</string>
+    <string name="action_collapse">Contraer</string>
+    <plurals name="today_keep_streak"><item quantity="one">Te queda un paso para sostener tu racha de %2$d días</item><item quantity="other">Te quedan %1$d pasos para sostener tu racha de %2$d días</item></plurals>
 </resources>
