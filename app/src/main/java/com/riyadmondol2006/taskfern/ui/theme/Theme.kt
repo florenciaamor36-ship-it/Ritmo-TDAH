@@ -30,11 +30,11 @@ import com.riyadmondol2006.taskfern.data.prefs.ThemeMode
 
 /** Seed colours of the accent palettes offered when dynamic colour is off. */
 fun Accent.seed(): Color = when (this) {
-    Accent.FERN -> Color(0xFF176E6B)
-    Accent.MOSS -> Color(0xFF5B6B2A)
-    Accent.OCEAN -> Color(0xFF256A7C)
-    Accent.DUSK -> Color(0xFF5A5891)
-    Accent.CLAY -> Color(0xFF9A5A3A)
+    Accent.FERN -> Color(0xFFE64FAE)
+    Accent.MOSS -> Color(0xFF8A58E8)
+    Accent.OCEAN -> Color(0xFF22AFC1)
+    Accent.DUSK -> Color(0xFF6F66E8)
+    Accent.CLAY -> Color(0xFFFF8B55)
 }
 
 /** Colours that carry meaning in the app and stay recognisable in every theme. */
@@ -73,64 +73,36 @@ private fun tone(seed: Color, lightness: Float, saturationScale: Float = 1f): Co
 }
 
 private fun lightScheme(seed: Color): ColorScheme = lightColorScheme(
-    primary = tone(seed, 0.30f),
-    onPrimary = Color.White,
-    primaryContainer = tone(seed, 0.87f, 0.55f),
-    onPrimaryContainer = tone(seed, 0.12f),
-    secondary = tone(seed, 0.35f, 0.25f),
-    onSecondary = Color.White,
-    secondaryContainer = tone(seed, 0.89f, 0.30f),
-    onSecondaryContainer = tone(seed, 0.13f, 0.30f),
-    tertiary = Color(0xFF7A5A2E),
-    onTertiary = Color.White,
-    tertiaryContainer = Color(0xFFF8DDB5),
-    onTertiaryContainer = Color(0xFF2A1800),
-    background = tone(seed, 0.975f, 0.20f),
-    onBackground = Color(0xFF191C1A),
-    surface = tone(seed, 0.975f, 0.20f),
-    onSurface = Color(0xFF191C1A),
-    surfaceVariant = tone(seed, 0.90f, 0.15f),
-    onSurfaceVariant = Color(0xFF414943),
-    surfaceContainerLowest = Color.White,
-    surfaceContainerLow = tone(seed, 0.955f, 0.18f),
-    surfaceContainer = tone(seed, 0.94f, 0.18f),
-    surfaceContainerHigh = tone(seed, 0.925f, 0.16f),
-    surfaceContainerHighest = tone(seed, 0.905f, 0.15f),
-    outline = Color(0xFF717973),
-    outlineVariant = Color(0xFFC1C9C2),
-    error = Color(0xFFB3261E),
-    errorContainer = Color(0xFFF9DEDC),
+    primary = tone(seed, 0.40f), onPrimary = Color.White,
+    primaryContainer = Color(0xFFFFE0F2), onPrimaryContainer = Color(0xFF421133),
+    secondary = Color(0xFF187D83), onSecondary = Color.White,
+    secondaryContainer = Color(0xFFC9F5F0), onSecondaryContainer = Color(0xFF073B3F),
+    tertiary = Color(0xFF9A6500), onTertiary = Color.White,
+    tertiaryContainer = Color(0xFFFFE7A8), onTertiaryContainer = Color(0xFF3D2800),
+    background = Color(0xFFFFF7FC), onBackground = Color(0xFF291B2C),
+    surface = Color(0xFFFFF7FC), onSurface = Color(0xFF291B2C),
+    surfaceVariant = Color(0xFFF6E8F3), onSurfaceVariant = Color(0xFF5B4A5D),
+    surfaceContainerLowest = Color.White, surfaceContainerLow = Color(0xFFFFF0F8),
+    surfaceContainer = Color(0xFFFFEAF5), surfaceContainerHigh = Color(0xFFFBE2F0),
+    surfaceContainerHighest = Color(0xFFF3D9EA), outline = Color(0xFF88758A),
+    outlineVariant = Color(0xFFE4C9DE), error = Color(0xFFBA1A48), errorContainer = Color(0xFFFFD9E1),
 )
 
 private fun darkScheme(seed: Color, amoled: Boolean): ColorScheme {
     val base = darkColorScheme(
-        primary = tone(seed, 0.72f, 0.55f),
-        onPrimary = tone(seed, 0.13f),
-        primaryContainer = tone(seed, 0.24f),
-        onPrimaryContainer = tone(seed, 0.88f, 0.55f),
-        secondary = tone(seed, 0.75f, 0.25f),
-        onSecondary = tone(seed, 0.15f, 0.30f),
-        secondaryContainer = tone(seed, 0.25f, 0.20f),
-        onSecondaryContainer = tone(seed, 0.88f, 0.30f),
-        tertiary = Color(0xFFE9C08B),
-        onTertiary = Color(0xFF442B05),
-        tertiaryContainer = Color(0xFF5E4119),
-        onTertiaryContainer = Color(0xFFFFDDB4),
-        background = tone(seed, 0.065f, 0.15f),
-        onBackground = Color(0xFFE1E3DF),
-        surface = tone(seed, 0.065f, 0.15f),
-        onSurface = Color(0xFFE1E3DF),
-        surfaceVariant = tone(seed, 0.20f, 0.10f),
-        onSurfaceVariant = Color(0xFFC1C9C2),
-        surfaceContainerLowest = tone(seed, 0.045f, 0.15f),
-        surfaceContainerLow = tone(seed, 0.09f, 0.14f),
-        surfaceContainer = tone(seed, 0.11f, 0.13f),
-        surfaceContainerHigh = tone(seed, 0.14f, 0.12f),
-        surfaceContainerHighest = tone(seed, 0.17f, 0.11f),
-        outline = Color(0xFF8B938C),
-        outlineVariant = Color(0xFF414943),
-        error = Color(0xFFF2B8B5),
-        errorContainer = Color(0xFF8C1D18),
+        primary = tone(seed, 0.78f), onPrimary = Color(0xFF39112D),
+        primaryContainer = Color(0xFF63254F), onPrimaryContainer = Color(0xFFFFD8EE),
+        secondary = Color(0xFF79DDD2), onSecondary = Color(0xFF003736),
+        secondaryContainer = Color(0xFF155451), onSecondaryContainer = Color(0xFFB6F3E9),
+        tertiary = Color(0xFFFFD166), onTertiary = Color(0xFF402D00),
+        tertiaryContainer = Color(0xFF624800), onTertiaryContainer = Color(0xFFFFE7A8),
+        background = Color(0xFF1C1422), onBackground = Color(0xFFF5EAF4),
+        surface = Color(0xFF1C1422), onSurface = Color(0xFFF5EAF4),
+        surfaceVariant = Color(0xFF382B3D), onSurfaceVariant = Color(0xFFD6C2D6),
+        surfaceContainerLowest = Color(0xFF17101D), surfaceContainerLow = Color(0xFF251A2B),
+        surfaceContainer = Color(0xFF2D2033), surfaceContainerHigh = Color(0xFF38283F),
+        surfaceContainerHighest = Color(0xFF44304B), outline = Color(0xFFA994AA),
+        outlineVariant = Color(0xFF59465E), error = Color(0xFFFFB2BD), errorContainer = Color(0xFF7D2942),
     )
     return if (amoled) base.amoled() else base
 }
@@ -159,11 +131,11 @@ val TaskfernTypography = Typography().let { t ->
 }
 
 val TaskfernShapes = Shapes(
-    extraSmall = RoundedCornerShape(6.dp),
-    small = RoundedCornerShape(10.dp),
-    medium = RoundedCornerShape(16.dp),
-    large = RoundedCornerShape(22.dp),
-    extraLarge = RoundedCornerShape(30.dp),
+    extraSmall = RoundedCornerShape(10.dp),
+    small = RoundedCornerShape(16.dp),
+    medium = RoundedCornerShape(22.dp),
+    large = RoundedCornerShape(28.dp),
+    extraLarge = RoundedCornerShape(36.dp),
 )
 
 /** Small text used for metadata (due labels, counts). */
