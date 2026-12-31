@@ -40,6 +40,8 @@ jobs:
       - name: Build APK for emulator
         run: ./gradlew :app:assembleDebug --stacktrace
       - name: Boot emulator, launch app, and capture screen
+        env:
+          ANDROID_I_WANT_MY_TCG: "yes"
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 35
