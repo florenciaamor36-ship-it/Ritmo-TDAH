@@ -50,7 +50,10 @@ jobs:
           script: |
             adb install -r app/build/outputs/apk/debug/app-debug.apk
             adb shell monkey -p ar.laclaveargentina.ritmotdah.debug 1
-            sleep 20
+            sleep 35
+            # Dismiss a transient Android System UI ANR dialog if the software emulator shows one.
+            adb shell input tap 420 1025 || true
+            sleep 30
             adb exec-out screencap -p > ritmo-tdah-emulator.png
       - uses: actions/upload-artifact@v4
         with:
