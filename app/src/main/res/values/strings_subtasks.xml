@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Editor -->
-    <string name="subtasks_title">Subtasks</string>
-    <string name="subtasks_progress">Subtasks · %1$d of %2$d</string>
-    <string name="subtasks_add_hint">Add subtask</string>
-    <string name="subtasks_delete">Delete subtask %1$s</string>
-    <string name="subtasks_reorder">Move subtask %1$s</string>
-    <string name="subtasks_deleted">Subtask deleted</string>
-    <string name="subtasks_all_done">All subtasks done — complete the task?</string>
-    <string name="subtasks_complete_task">Complete</string>
-
-    <!-- Task rows -->
-    <string name="subtasks_hide">Hide subtasks</string>
+    <string name="subtasks_title">Subtareas</string>
+    <string name="subtasks_progress">Subtareas · %1$d de %2$d</string>
+    <string name="subtasks_add_hint">Agregar subtarea</string>
+    <string name="subtasks_delete">Eliminar subtarea %1$s</string>
+    <string name="subtasks_reorder">Mover subtarea %1$s</string>
+    <string name="subtasks_deleted">Se eliminó la subtarea</string>
+    <string name="subtasks_all_done">Listo, completaste todas las subtareas. ¿Querés completar la tarea?</string>
+    <string name="subtasks_complete_task">Completar tarea</string>
+    <string name="subtasks_hide">Ocultar subtareas</string>
     <plurals name="subtasks_done_of">
-        <item quantity="one">%1$d of %2$d done</item>
-        <item quantity="other">%1$d of %2$d done</item>
+        <item quantity="one">%1$d de %2$d hechas</item>
+        <item quantity="other">%1$d de %2$d hechas</item>
     </plurals>
     <plurals name="subtasks_show">
         <item quantity="one">Show %d subtask</item>
