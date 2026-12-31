@@ -93,7 +93,7 @@ val updateRepo: String = providers.gradleProperty("taskfern.updateRepo").orNull?
     } ?: "florenciaamor36-ship-it/Ritmo-TDAH"
 
 android {
-    namespace = "ar.laclaveargentina.ritmotdah"
+    namespace = "com.riyadmondol2006.taskfern"
     compileSdk = 37
 
     defaultConfig {
