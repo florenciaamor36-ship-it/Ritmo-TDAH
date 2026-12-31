@@ -1,0 +1,48 @@
+name: Ritmo TDAH capture (requested)
+on:
+  push:
+    branches: ["zapia/ritmo-tdah-mvp"]
+    paths:
+      - ".github/workflows/ritmo-capture-once.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  screenshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: zapia/ritmo-tdah-mvp
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build debug APK
+        run: ./gradlew :app:assembleDebug --stacktrace
+      - name: Boot emulator and capture Ritmo TDAH
+        env:
+          ANDROID_I_WANT_MY_TCG: "yes"
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          profile: pixel_2
+          script: |
+            adb install -r app/build/outputs/apk/debug/app-debug.apk
+            adb shell cmd locale set-app-locales ar.laclaveargentina.ritmotdah.debug --user 0 es-AR || true
+            adb shell monkey -p ar.laclaveargentina.ritmotdah.debug 1
+            sleep 35
+            # Wait out the software-emulator System UI ANR if it appears.
+            adb shell input tap 330 840 || true
+            sleep 12
+            # Dismiss first-run notification explanation without changing system permission.
+            adb shell input tap 420 1170 || true
+            sleep 8
+            adb exec-out screencap -p > ritmo-tdah-emulator.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ritmo-tdah-requested-screenshot
+          path: ritmo-tdah-emulator.png
+          if-no-files-found: error
