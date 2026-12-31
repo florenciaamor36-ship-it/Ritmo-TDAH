@@ -30,7 +30,7 @@ import com.riyadmondol2006.taskfern.data.prefs.ThemeMode
 
 /** Seed colours of the accent palettes offered when dynamic colour is off. */
 fun Accent.seed(): Color = when (this) {
-    Accent.FERN -> Color(0xFF2F6B4F)
+    Accent.FERN -> Color(0xFF176E6B)
     Accent.MOSS -> Color(0xFF5B6B2A)
     Accent.OCEAN -> Color(0xFF256A7C)
     Accent.DUSK -> Color(0xFF5A5891)
