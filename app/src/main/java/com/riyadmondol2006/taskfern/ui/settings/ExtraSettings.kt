@@ -134,14 +134,6 @@ internal fun AutomationSettings(
                 }
             }
         }
-        SettingsItem(
-            title = stringResource(R.string.settings_automation_help),
-            summary = stringResource(R.string.settings_automation_help_summary),
-            icon = Icons.AutoMirrored.Outlined.HelpOutline,
-            onClick = {
-                if (!context.openWebPage("${BuildConfig.REPO_URL}/blob/main/docs/AUTOMATION.md")) onMessage(resources.getString(R.string.about_no_browser))
-            },
-        )
     }
     if (confirmRenew) {
         ConfirmDialog(
