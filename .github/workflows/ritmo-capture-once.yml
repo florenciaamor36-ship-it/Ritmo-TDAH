@@ -34,10 +34,12 @@ jobs:
             adb shell cmd locale set-app-locales ar.laclaveargentina.ritmotdah.debug --user 0 es-AR || true
             adb shell monkey -p ar.laclaveargentina.ritmotdah.debug 1
             sleep 35
-            # Wait out the software-emulator System UI ANR if it appears.
-            adb shell input tap 330 840 || true
-            sleep 12
-            # Dismiss first-run notification explanation without changing system permission.
+            # The visible Android ANR dialog puts Wait near the lower option on 1080x1920.
+            adb shell input tap 330 1035 || true
+            sleep 30
+            adb shell input tap 330 1035 || true
+            sleep 15
+            # Dismiss first-run notification explanation without granting system permission.
             adb shell input tap 420 1170 || true
             sleep 8
             adb exec-out screencap -p > ritmo-tdah-emulator.png
