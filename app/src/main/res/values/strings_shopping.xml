@@ -1,112 +1,101 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Shopping home -->
-    <string name="shopping_title">Shopping</string>
-    <string name="shopping_new_list">New list</string>
-    <string name="shopping_create">Create</string>
-    <string name="shopping_edit_list">Edit name &amp; colour</string>
-    <string name="shopping_list_name">Name</string>
-    <string name="shopping_list_name_hint">e.g. Groceries</string>
-    <string name="shopping_list_color">Colour</string>
-    <string name="shopping_color_option">Colour %1$d</string>
-    <string name="shopping_list_options">Options for %1$s</string>
-    <string name="shopping_from_template">From a template</string>
-    <string name="shopping_manage_templates">Manage templates</string>
-    <string name="shopping_no_templates">No shopping templates yet. Create one in Templates to start a list in one tap.</string>
-    <string name="shopping_empty_title">No shopping lists yet</string>
-    <string name="shopping_empty_message">Make a list for groceries, the pharmacy or anything you buy often. Taskfern remembers what you buy so the next list is quicker.</string>
-    <string name="shopping_card_empty">Nothing on the list</string>
-    <string name="shopping_card_all_done">Everything is in the cart</string>
+    <string name="shopping_title">Compras</string>
+    <string name="shopping_new_list">Nueva lista</string>
+    <string name="shopping_create">Crear</string>
+    <string name="shopping_edit_list">Editar nombre y color</string>
+    <string name="shopping_list_name">Nombre</string>
+    <string name="shopping_list_name_hint">Por ejemplo: Supermercado</string>
+    <string name="shopping_list_color">Color</string>
+    <string name="shopping_color_option">Color %1$d</string>
+    <string name="shopping_list_options">Opciones de %1$s</string>
+    <string name="shopping_from_template">Usar una plantilla</string>
+    <string name="shopping_manage_templates">Administrar plantillas</string>
+    <string name="shopping_no_templates">Todavía no hay plantillas de compras. Creá una en Plantillas para armar una lista con un toque.</string>
+    <string name="shopping_empty_title">Todavía no hay listas de compras</string>
+    <string name="shopping_empty_message">Armá una lista para el súper, la farmacia o lo que comprás seguido. Ritmo TDAH recuerda tus compras para que la próxima lista sea más rápida.</string>
+    <string name="shopping_card_empty">No hay nada en la lista</string>
+    <string name="shopping_card_all_done">Ya está todo en el carrito</string>
     <plurals name="shopping_card_remaining">
-        <item quantity="one">%1$d of %2$d left to buy</item>
-        <item quantity="other">%1$d of %2$d left to buy</item>
+        <item quantity="one">Queda %1$d de %2$d por comprar</item>
+        <item quantity="other">Quedan %1$d de %2$d por comprar</item>
     </plurals>
-    <string name="shopping_copy_name">%1$s (copy)</string>
-    <string name="shopping_duplicated">Copy created</string>
-    <string name="shopping_delete_list_title">Delete this list?</string>
-    <string name="shopping_delete_list_message">“%1$s” and all its items will be removed. This cannot be undone.</string>
-
-    <!-- Shopping list -->
-    <string name="shopping_duplicate_list">Duplicate list</string>
-    <string name="shopping_delete_list">Delete list</string>
-    <string name="shopping_show_cart">Show items in the cart</string>
-    <string name="shopping_hide_cart">Hide items in the cart</string>
-    <string name="shopping_uncheck_all">Uncheck all</string>
-    <string name="shopping_unchecked_all">All items are back on the list</string>
-    <string name="shopping_clear_cart">Remove items in the cart</string>
-    <string name="shopping_clear_cart_short">Clear</string>
-    <string name="shopping_show_prices">Show prices &amp; total</string>
-    <string name="shopping_hide_prices">Hide prices &amp; total</string>
-    <string name="shopping_in_cart">In the cart</string>
-    <string name="shopping_all_in_cart">All done. Everything is in the cart.</string>
-    <string name="shopping_list_empty_title">This list is empty</string>
-    <string name="shopping_list_empty_message">Type below to add items. Amounts work too, like “2 kg rice” or “eggs x12”.</string>
+    <string name="shopping_copy_name">%1$s (copia)</string>
+    <string name="shopping_duplicated">Se creó la copia</string>
+    <string name="shopping_delete_list_title">¿Eliminar esta lista?</string>
+    <string name="shopping_delete_list_message">Se van a eliminar «%1$s» y todos sus artículos. No se puede deshacer.</string>
+    <string name="shopping_duplicate_list">Duplicar lista</string>
+    <string name="shopping_delete_list">Eliminar lista</string>
+    <string name="shopping_show_cart">Mostrar artículos del carrito</string>
+    <string name="shopping_hide_cart">Ocultar artículos del carrito</string>
+    <string name="shopping_uncheck_all">Desmarcar todo</string>
+    <string name="shopping_unchecked_all">Todos los artículos volvieron a la lista</string>
+    <string name="shopping_clear_cart">Quitar lo que está en el carrito</string>
+    <string name="shopping_clear_cart_short">Vaciar</string>
+    <string name="shopping_show_prices">Mostrar precios y total</string>
+    <string name="shopping_hide_prices">Ocultar precios y total</string>
+    <string name="shopping_in_cart">En el carrito</string>
+    <string name="shopping_all_in_cart">Listo, ya está todo en el carrito.</string>
+    <string name="shopping_list_empty_title">La lista está vacía</string>
+    <string name="shopping_list_empty_message">Escribí abajo para agregar artículos. También podés indicar cantidades, como «2 kg de arroz» o «12 huevos».</string>
     <plurals name="shopping_progress">
-        <item quantity="one">%1$d of %2$d in the cart</item>
-        <item quantity="other">%1$d of %2$d in the cart</item>
+        <item quantity="one">%1$d de %2$d en el carrito</item>
+        <item quantity="other">%1$d de %2$d en el carrito</item>
     </plurals>
     <plurals name="shopping_left">
-        <item quantity="one">%d left</item>
-        <item quantity="other">%d left</item>
+        <item quantity="one">queda %d</item>
+        <item quantity="other">quedan %d</item>
     </plurals>
     <plurals name="shopping_cleared">
-        <item quantity="one">%d item removed</item>
-        <item quantity="other">%d items removed</item>
+        <item quantity="one">Se quitó %d artículo</item>
+        <item quantity="other">Se quitaron %d artículos</item>
     </plurals>
-    <string name="shopping_item_deleted">Removed “%1$s”</string>
-    <string name="shopping_edit_item">Edit %1$s</string>
-    <string name="shopping_total_estimate">About %1$s</string>
-    <string name="shopping_total_in_cart">%1$s in the cart</string>
+    <string name="shopping_item_deleted">Se quitó «%1$s»</string>
+    <string name="shopping_edit_item">Editar %1$s</string>
+    <string name="shopping_total_estimate">Aproximadamente %1$s</string>
+    <string name="shopping_total_in_cart">%1$s en el carrito</string>
     <plurals name="shopping_total_unpriced">
-        <item quantity="one">%d item has no price yet</item>
-        <item quantity="other">%d items have no price yet</item>
+        <item quantity="one">%d artículo todavía no tiene precio</item>
+        <item quantity="other">%d artículos todavía no tienen precio</item>
     </plurals>
-    <string name="shopping_total_hint">Add prices in an item’s details to see an estimated total.</string>
-
-    <!-- Sharing -->
-    <string name="shopping_share_title">Share list</string>
-    <string name="shopping_share_empty">Add some items before sharing the list</string>
-    <string name="shopping_share_unavailable">No app on this device can share text</string>
-
-    <!-- Quick entry -->
-    <string name="shopping_entry_hint">Add an item, e.g. 2 kg rice</string>
-    <string name="shopping_add_item">Add item</string>
-    <string name="shopping_buy_again">Buy again</string>
-    <string name="shopping_duplicate_title">“%1$s” is already on the list</string>
-    <string name="shopping_duplicate_current">Currently %1$s</string>
-    <string name="shopping_duplicate_merge">Make it %1$s</string>
-    <string name="shopping_duplicate_add_anyway">Add separately</string>
-    <string name="shopping_duplicate_keep">Keep one</string>
-
-    <!-- Item details -->
-    <string name="shopping_item_details">Item details</string>
-    <string name="shopping_item_name">Name</string>
-    <string name="shopping_item_name_required">An item needs a name</string>
-    <string name="shopping_item_quantity">Quantity</string>
-    <string name="shopping_item_unit">Unit</string>
-    <string name="shopping_item_unit_hint">kg, pack, bottle…</string>
-    <string name="shopping_item_price">Price</string>
-    <string name="shopping_item_price_help">Optional. Per piece for counted items; for the whole amount for weights and volumes (g, kg, l…).</string>
-    <string name="shopping_item_price_invalid">Use a number like 2.50</string>
-    <string name="shopping_item_price_line">%1$s comes to %2$s</string>
-    <string name="shopping_item_note">Note</string>
-    <string name="shopping_item_note_hint">Brand, size, where to find it…</string>
-    <string name="shopping_item_aisle">Aisle</string>
-    <string name="shopping_item_order">Order in this aisle</string>
-    <string name="shopping_move_up">Move up</string>
-    <string name="shopping_move_down">Move down</string>
-
-    <!-- Aisles -->
-    <string name="shopping_cat_produce">Produce</string>
-    <string name="shopping_cat_dairy">Dairy &amp; eggs</string>
-    <string name="shopping_cat_bakery">Bakery</string>
-    <string name="shopping_cat_meat">Meat &amp; fish</string>
-    <string name="shopping_cat_pantry">Pantry</string>
-    <string name="shopping_cat_frozen">Frozen</string>
-    <string name="shopping_cat_drinks">Drinks</string>
-    <string name="shopping_cat_snacks">Snacks</string>
-    <string name="shopping_cat_household">Household</string>
-    <string name="shopping_cat_personal">Personal care</string>
-    <string name="shopping_cat_baby_pet">Baby &amp; pet</string>
-    <string name="shopping_cat_other">Other</string>
+    <string name="shopping_total_hint">Agregá precios en los detalles de cada artículo para ver un total estimado.</string>
+    <string name="shopping_share_title">Compartir lista</string>
+    <string name="shopping_share_empty">Agregá artículos antes de compartir la lista</string>
+    <string name="shopping_share_unavailable">No hay una app disponible para compartir texto</string>
+    <string name="shopping_entry_hint">Agregar un artículo, por ejemplo: 2 kg de arroz</string>
+    <string name="shopping_add_item">Agregar artículo</string>
+    <string name="shopping_buy_again">Volver a comprar</string>
+    <string name="shopping_duplicate_title">«%1$s» ya está en la lista</string>
+    <string name="shopping_duplicate_current">Ahora: %1$s</string>
+    <string name="shopping_duplicate_merge">Cambiar a %1$s</string>
+    <string name="shopping_duplicate_add_anyway">Agregar por separado</string>
+    <string name="shopping_duplicate_keep">Dejar uno solo</string>
+    <string name="shopping_item_details">Detalles del artículo</string>
+    <string name="shopping_item_name">Nombre</string>
+    <string name="shopping_item_name_required">El artículo necesita un nombre</string>
+    <string name="shopping_item_quantity">Cantidad</string>
+    <string name="shopping_item_unit">Unidad</string>
+    <string name="shopping_item_unit_hint">kg, paquete, botella…</string>
+    <string name="shopping_item_price">Precio</string>
+    <string name="shopping_item_price_help">Opcional. Precio por unidad para artículos contados; por cantidad completa para peso o volumen (g, kg, l…).</string>
+    <string name="shopping_item_price_invalid">Ingresá un número, por ejemplo 2,50</string>
+    <string name="shopping_item_price_line">%1$s da un total de %2$s</string>
+    <string name="shopping_item_note">Nota</string>
+    <string name="shopping_item_note_hint">Marca, tamaño, dónde encontrarlo…</string>
+    <string name="shopping_item_aisle">Pasillo</string>
+    <string name="shopping_item_order">Orden en este pasillo</string>
+    <string name="shopping_move_up">Subir</string>
+    <string name="shopping_move_down">Bajar</string>
+    <string name="shopping_cat_produce">Frutas y verduras</string>
+    <string name="shopping_cat_dairy">Lácteos y huevos</string>
+    <string name="shopping_cat_bakery">Panadería</string>
+    <string name="shopping_cat_meat">Carnes y pescados</string>
+    <string name="shopping_cat_pantry">Almacén</string>
+    <string name="shopping_cat_frozen">Congelados</string>
+    <string name="shopping_cat_drinks">Bebidas</string>
+    <string name="shopping_cat_snacks">Golosinas y snacks</string>
+    <string name="shopping_cat_household">Limpieza y hogar</string>
+    <string name="shopping_cat_personal">Cuidado personal</string>
+    <string name="shopping_cat_baby_pet">Bebés y mascotas</string>
+    <string name="shopping_cat_other">Otros</string>
 </resources>
