@@ -151,17 +151,17 @@
         <item quantity="one">%d day before</item>
         <item quantity="other">%d days before</item>
     </plurals>
-    <string name="notification_reminder_fallback">Reminder from Taskfern</string>
+    <string name="notification_reminder_fallback">Recordatorio de Ritmo TDAH</string>
 
     <!-- Notification channels -->
-    <string name="channel_reminders">Task reminders</string>
-    <string name="channel_reminders_desc">Reminders for tasks at the time you chose</string>
-    <string name="channel_routines">Routine reminders</string>
-    <string name="channel_routines_desc">A nudge when a routine is scheduled to start</string>
-    <string name="channel_agenda">Daily agenda</string>
-    <string name="channel_agenda_desc">One quiet summary of the day each morning (off by default)</string>
-    <string name="channel_focus">Focus timer</string>
-    <string name="channel_focus_desc">Tells you when a focus session ends</string>
+    <string name="channel_reminders">Recordatorios de tareas</string>
+    <string name="channel_reminders_desc">Avisos para las tareas en el horario que elegiste</string>
+    <string name="channel_routines">Recordatorios de rutinas</string>
+    <string name="channel_routines_desc">Un aviso cuando está por empezar una rutina</string>
+    <string name="channel_agenda">Resumen diario</string>
+    <string name="channel_agenda_desc">Un resumen tranquilo de la jornada por la mañana (desactivado por defecto)</string>
+    <string name="channel_focus">Temporizador de enfoque</string>
+    <string name="channel_focus_desc">Te avisa cuando termina una sesión de enfoque</string>
     <plurals name="agenda_title">
         <item quantity="one">%d task for today</item>
         <item quantity="other">%d tasks for today</item>
@@ -177,16 +177,16 @@
     </plurals>
 
     <!-- Focus -->
-    <string name="focus_done_title">Focus session complete</string>
-    <string name="focus_done_text">%1$d minutes of focus. Time for a short break.</string>
-    <string name="focus_done_text_task">%1$d minutes on “%2$s”. Time for a short break.</string>
+    <string name="focus_done_title">Sesión de enfoque terminada</string>
+    <string name="focus_done_text">%1$d minutes of focus. Momento de hacer una pausa breve.</string>
+    <string name="focus_done_text_task">%1$d minutes on “%2$s”. Momento de hacer una pausa breve.</string>
 
     <!-- Launcher shortcuts -->
-    <string name="shortcut_add_task_short">New task</string>
-    <string name="shortcut_add_task_long">Add a new task</string>
+    <string name="shortcut_add_task_short">Nueva tarea</string>
+    <string name="shortcut_add_task_long">Agregar una tarea</string>
     <string name="shortcut_today_short">Today</string>
-    <string name="shortcut_today_long">Open Today</string>
+    <string name="shortcut_today_long">Abrir Hoy</string>
     <string name="shortcut_shopping_short">Shopping</string>
-    <string name="shortcut_shopping_long">Open shopping lists</string>
-    <string name="share_target_label">Add to Taskfern</string>
+    <string name="shortcut_shopping_long">Abrir listas de compras</string>
+    <string name="share_target_label">Agregar a Ritmo TDAH</string>
 </resources>
