@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Full-screen reminder -->
-    <string name="alert_now">Time for</string>
-    <string name="alert_also_today">Also today</string>
-    <string name="alert_start">Start now</string>
-
-    <!-- Edge dock -->
-    <string name="dock_handle">Open today’s tasks</string>
-    <string name="dock_panel_empty">Nothing left for today.</string>
-    <string name="dock_panel_open">Open app</string>
+    <string name="alert_now">Es hora de %1$s</string>
+    <string name="alert_also_today">También para hoy</string>
+    <string name="alert_start">Empezar ahora</string>
+    <string name="dock_handle">Abrir tareas de hoy</string>
+    <string name="dock_panel_empty">No queda nada para hoy.</string>
+    <string name="dock_panel_open">Abrir la app</string>
 </resources>
