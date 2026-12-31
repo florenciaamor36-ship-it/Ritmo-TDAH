@@ -54,6 +54,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
@@ -306,45 +307,56 @@ private fun TodayHeader(state: TodayState) {
             style = MaterialTheme.typography.headlineLarge,
             modifier = Modifier.semantics { heading() },
         )
-        Spacer(Modifier.height(14.dp))
-        Card(
-            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-            shape = MaterialTheme.shapes.large,
-        ) {
-            Row(Modifier.fillMaxWidth().padding(18.dp), verticalAlignment = Alignment.CenterVertically) {
-                Box(contentAlignment = Alignment.Center) {
-                    CircularProgressIndicator(
-                        progress = { progress },
-                        modifier = Modifier.size(58.dp),
-                        strokeWidth = 6.dp,
-                        color = MaterialTheme.colorScheme.primary,
-                        trackColor = MaterialTheme.colorScheme.surface.copy(alpha = 0.6f),
-                    )
-                    Text(
-                        "${(progress * 100).toInt()}%",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = MaterialTheme.colorScheme.onPrimaryContainer,
-                    )
-                }
-                Spacer(Modifier.width(16.dp))
-                Column(Modifier.weight(1f)) {
-                    Text(
-                        if (state.remaining == 0) stringResource(R.string.today_summary_clear)
-                        else context.resources.getQuantityString(R.plurals.today_summary_left, state.remaining, state.remaining),
-                        style = MaterialTheme.typography.titleLarge,
-                        color = MaterialTheme.colorScheme.onPrimaryContainer,
-                    )
-                    val parts = buildList {
-                        if (state.completedToday.isNotEmpty()) add(context.resources.getQuantityString(R.plurals.today_summary_done, state.completedToday.size, state.completedToday.size))
-                        if (state.overdue.isNotEmpty()) add(context.resources.getQuantityString(R.plurals.agenda_overdue, state.overdue.size, state.overdue.size))
-                        if (state.routinesLeft > 0) add(context.resources.getQuantityString(R.plurals.today_routines_left, state.routinesLeft, state.routinesLeft))
-                    }
-                    if (parts.isNotEmpty()) {
-                        Text(
-                            parts.joinToString(" · "),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.8f),
+        Spacer(Modifier.height(6.dp))
+        Text(
+            stringResource(R.string.today_hero_subtitle),
+            style = MaterialTheme.typography.bodyLarge,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(Modifier.height(16.dp))
+        Card(shape = MaterialTheme.shapes.extraLarge, elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)) {
+            Column(
+                Modifier.fillMaxWidth()
+                    .background(Brush.linearGradient(listOf(MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.tertiaryContainer)))
+                    .padding(20.dp),
+            ) {
+                Text(
+                    stringResource(R.string.today_hero_title),
+                    style = MaterialTheme.typography.titleLarge,
+                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                )
+                Spacer(Modifier.height(16.dp))
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    Box(contentAlignment = Alignment.Center) {
+                        CircularProgressIndicator(
+                            progress = { progress },
+                            modifier = Modifier.size(68.dp),
+                            strokeWidth = 7.dp,
+                            color = MaterialTheme.colorScheme.primary,
+                            trackColor = MaterialTheme.colorScheme.surface.copy(alpha = 0.75f),
                         )
+                        Text(
+                            "${(progress * 100).toInt()}%",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = MaterialTheme.colorScheme.onPrimaryContainer,
+                        )
+                    }
+                    Spacer(Modifier.width(16.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(
+                            if (state.remaining == 0) stringResource(R.string.today_summary_clear)
+                            else context.resources.getQuantityString(R.plurals.today_summary_left, state.remaining, state.remaining),
+                            style = MaterialTheme.typography.titleLarge,
+                            color = MaterialTheme.colorScheme.onPrimaryContainer,
+                        )
+                        val parts = buildList {
+                            if (state.completedToday.isNotEmpty()) add(context.resources.getQuantityString(R.plurals.today_summary_done, state.completedToday.size, state.completedToday.size))
+                            if (state.overdue.isNotEmpty()) add(context.resources.getQuantityString(R.plurals.agenda_overdue, state.overdue.size, state.overdue.size))
+                            if (state.routinesLeft > 0) add(context.resources.getQuantityString(R.plurals.today_routines_left, state.routinesLeft, state.routinesLeft))
+                        }
+                        if (parts.isNotEmpty()) {
+                            Text(parts.joinToString(" · "), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.82f))
+                        }
                     }
                 }
             }
