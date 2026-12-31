@@ -1,0 +1,57 @@
+name: Ritmo TDAH build and screenshot
+on:
+  push:
+    branches: ["zapia/ritmo-tdah-mvp"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: zapia/ritmo-tdah-mvp
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build debug APK
+        run: ./gradlew :app:assembleDebug --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ritmo-tdah-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+  screenshot:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: zapia/ritmo-tdah-mvp
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build APK for emulator
+        run: ./gradlew :app:assembleDebug --stacktrace
+      - name: Boot emulator, launch app, and capture screen
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          profile: pixel_2
+          script: |
+            adb install -r app/build/outputs/apk/debug/app-debug.apk
+            adb shell monkey -p ar.laclaveargentina.ritmotdah.debug 1
+            sleep 20
+            adb exec-out screencap -p > ritmo-tdah-emulator.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ritmo-tdah-emulator-screenshot
+          path: ritmo-tdah-emulator.png
+          if-no-files-found: error
