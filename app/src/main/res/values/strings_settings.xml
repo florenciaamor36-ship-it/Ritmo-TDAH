@@ -142,7 +142,7 @@
     <string name="about_apache_full">Licencia Apache, versión 2.0</string>
     <string name="settings_section_widgets">Home-screen widgets</string>
     <string name="settings_widgets_explain">Tap a widget to place it on your home screen. You can also long-press the home screen and choose Widgets.</string>
-    <string name="settings_widgets_unsupported">Your launcher can\'t add widgets from here. Long-press the home screen, choose Widgets and look for Taskfern.</string>
+    <string name="settings_widgets_unsupported">No se pueden agregar widgets desde acá. Mantené apretada la pantalla de inicio, elegí Widgets y buscá Ritmo TDAH.</string>
     <string name="settings_widgets_add">Add to home screen</string>
     <string name="settings_day_start">New day starts at</string>
     <string name="settings_day_start_midnight">Midnight. Today rolls over at 12:00 AM.</string>
