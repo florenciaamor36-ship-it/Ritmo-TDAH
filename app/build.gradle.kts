@@ -90,14 +90,14 @@ val updateRepo: String = providers.gradleProperty("taskfern.updateRepo").orNull?
         if (!Regex("[A-Za-z0-9-]+/[A-Za-z0-9._-]+").matches(it)) {
             throw GradleException("taskfern.updateRepo '$it' must look like owner/repository")
         }
-    } ?: "riyadmondol2006/Taskfern"
+    } ?: "florenciaamor36-ship-it/Ritmo-TDAH"
 
 android {
-    namespace = "com.riyadmondol2006.taskfern"
+    namespace = "ar.laclaveargentina.ritmotdah"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.riyadmondol2006.taskfern"
+        applicationId = "ar.laclaveargentina.ritmotdah"
         minSdk = 26
         targetSdk = 37
         versionCode = appVersionCode
@@ -132,13 +132,13 @@ android {
         debug {
             applicationIdSuffix = ".debug"
             versionNameSuffix = "-debug"
-            resValue("string", "app_name", "Taskfern Debug")
+            resValue("string", "app_name", "Ritmo TDAH · Prueba")
         }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            resValue("string", "app_name", "Taskfern")
+            resValue("string", "app_name", "Ritmo TDAH")
             signingConfigs.findByName("release")?.let { signingConfig = it }
         }
     }
