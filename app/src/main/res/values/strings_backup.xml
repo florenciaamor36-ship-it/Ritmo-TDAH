@@ -1,137 +1,130 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="backup_title">Backup &amp; restore</string>
-    <string name="backup_intro">Taskfern keeps everything on this phone. A backup is one file that you save wherever you like and can restore on this or another phone.</string>
-    <string name="backup_section_export">Back up</string>
-    <string name="backup_section_restore">Restore</string>
-
-    <string name="backup_export">Export backup</string>
-    <string name="backup_export_summary">Tasks, lists, shopping, routines, templates, focus history and your settings in a single JSON file.</string>
-    <string name="backup_export_button">Export</string>
-    <string name="backup_calendar">Export to calendar (.ics)</string>
-    <string name="backup_calendar_summary">Open tasks with a due date as calendar events, for importing into a calendar app. Repeating tasks repeat there too when the rule has an exact match.</string>
-    <string name="backup_calendar_button">Export calendar</string>
-    <string name="backup_import">Restore from a backup</string>
-    <string name="backup_import_summary">Choose a Taskfern backup file. You’ll see what it contains before anything changes.</string>
-    <string name="backup_import_button">Choose file</string>
-
-    <string name="auto_backup_section">Automatic backup</string>
-    <string name="auto_backup_title">Back up to a folder</string>
-    <string name="auto_backup_summary">Choose a folder once and Taskfern saves a backup there every day or week. Pair it with a sync app such as Syncthing to keep a copy on your computer. Nothing is uploaded by Taskfern.</string>
-    <string name="auto_backup_choose">Choose folder</string>
+    <string name="backup_title">Copia de seguridad y restauración</string>
+    <string name="backup_intro">Ritmo TDAH guarda todo en este teléfono. La copia es un archivo que podés guardar donde quieras y restaurar en este u otro teléfono.</string>
+    <string name="backup_section_export">Crear una copia</string>
+    <string name="backup_section_restore">Restaurar</string>
+    <string name="backup_export">Crear copia de seguridad</string>
+    <string name="backup_export_summary">Tareas, listas, compras, rutinas, plantillas, historial de enfoque y ajustes en un solo archivo JSON.</string>
+    <string name="backup_export_button">Exportar copia</string>
+    <string name="backup_calendar">Exportar al calendario (.ics)</string>
+    <string name="backup_calendar_summary">Abrí las tareas con fecha como eventos para importarlas en otra app de calendario. Las tareas repetidas también se repiten si la regla coincide.</string>
+    <string name="backup_calendar_button">Exportar calendario</string>
+    <string name="backup_import">Restaurar desde una copia</string>
+    <string name="backup_import_summary">Elegí un archivo de respaldo de Ritmo TDAH. Antes de cambiar nada vas a ver qué contiene.</string>
+    <string name="backup_import_button">Elegir archivo</string>
+    <string name="auto_backup_section">Copia automática</string>
+    <string name="auto_backup_title">Guardar en una carpeta</string>
+    <string name="auto_backup_summary">Elegí una carpeta y Ritmo TDAH guardará una copia cada día o cada semana. Podés sincronizarla con otra app, como Syncthing. Tus datos no salen de la carpeta elegida.</string>
+    <string name="auto_backup_choose">Elegir carpeta</string>
     <string name="auto_backup_change">Change folder</string>
-    <string name="auto_backup_now">Back up now</string>
-    <string name="auto_backup_turn_off">Turn off</string>
+    <string name="auto_backup_now">Guardar copia ahora</string>
+    <string name="auto_backup_turn_off">Desactivar</string>
     <string name="auto_backup_every">How often</string>
-    <string name="auto_backup_daily">Daily</string>
-    <string name="auto_backup_weekly">Weekly</string>
+    <string name="auto_backup_daily">Todos los días</string>
+    <string name="auto_backup_weekly">Cada semana</string>
     <string name="auto_backup_keep">Keep</string>
-    <string name="auto_backup_keep_one">One file</string>
+    <string name="auto_backup_keep_one">Un solo archivo</string>
     <string name="auto_backup_keep_last">Last %1$d</string>
-    <string name="auto_backup_keep_one_summary">Always the same file, taskfern-auto.json, replaced each time</string>
-    <string name="auto_backup_keep_summary">One dated file per backup; older automatic ones are deleted</string>
-    <string name="auto_backup_status_last">Last backup: %1$s</string>
-    <string name="auto_backup_status_waiting">The first backup hasn’t been made yet.</string>
-    <string name="auto_backup_status_failed">The last backup failed. The folder may have been moved or deleted, or the storage is full. Choose the folder again.</string>
-    <string name="auto_backup_done">Backup saved</string>
-    <string name="auto_backup_failed_now">The backup couldn’t be saved there. Try another folder.</string>
-
-    <string name="backup_working_export">Saving backup…</string>
-    <string name="backup_working_calendar">Saving calendar file…</string>
-    <string name="backup_working_read">Checking the backup…</string>
+    <string name="auto_backup_keep_one_summary">Siempre el mismo archivo, ritmo-auto.json, que se reemplaza cada vez</string>
+    <string name="auto_backup_keep_summary">Un archivo fechado por copia; se borran las copias automáticas antiguas</string>
+    <string name="auto_backup_status_last">Última copia: %1$s</string>
+    <string name="auto_backup_status_waiting">Todavía no se hizo la primera copia.</string>
+    <string name="auto_backup_status_failed">Falló la última copia. Puede haberse movido la carpeta o estar lleno el almacenamiento. Elegí de nuevo la carpeta.</string>
+    <string name="auto_backup_done">Se guardó la copia</string>
+    <string name="auto_backup_failed_now">No se pudo guardar ahí. Probá con otra carpeta.</string>
+    <string name="backup_working_export">Guardando la copia…</string>
+    <string name="backup_working_calendar">Guardando el archivo de calendario…</string>
+    <string name="backup_working_read">Revisando la copia…</string>
     <string name="backup_working_import">Restoring…</string>
-
-    <string name="backup_preview_title">Ready to restore</string>
-    <string name="backup_preview_from">Backup from %1$s · Taskfern %2$s</string>
-    <string name="backup_preview_empty">This backup is empty.</string>
-    <string name="backup_restore_settings">Also restore settings</string>
+    <string name="backup_preview_title">Lista para restaurar</string>
+    <string name="backup_preview_from">Copia de %1$s · Ritmo TDAH %2$s</string>
+    <string name="backup_preview_empty">Esta copia está vacía.</string>
+    <string name="backup_restore_settings">Restaurar también los ajustes</string>
     <string name="backup_merge">Merge</string>
     <string name="backup_replace">Replace</string>
-    <string name="backup_merge_explain">Merge keeps everything you have and adds what’s new. Lists, shopping lists and routines with the same name are combined; tasks with the same title and creation time are skipped.</string>
-    <string name="backup_replace_explain">Replace deletes the current data on this phone and restores the backup exactly.</string>
-    <string name="backup_replace_title">Replace all data?</string>
-    <string name="backup_replace_message">This deletes everything currently in Taskfern on this phone (%1$s) and replaces it with the backup. This can’t be undone.</string>
-    <string name="backup_replace_nothing">There’s no data on this phone yet, so nothing will be lost.</string>
-    <string name="backup_replace_hint">Home-screen widgets are kept. If you’re unsure, export a backup of the current data first.</string>
-    <string name="backup_replace_confirm">Delete and replace</string>
-
-    <string name="backup_exported_title">Backup saved</string>
-    <string name="backup_exported">Saved %1$s, plus your settings.</string>
-    <string name="backup_exported_empty">Saved your settings. There are no tasks or lists yet.</string>
-    <string name="backup_merged_title">Backup merged</string>
+    <string name="backup_merge_explain">Combinar conserva todo lo que tenés y agrega lo nuevo. Se combinan las listas, las compras y las rutinas con el mismo nombre; las tareas con el mismo título y fecha de creación se reconocen como la misma.</string>
+    <string name="backup_replace_explain">Reemplazar borra los datos actuales del teléfono y restaura exactamente los de la copia.</string>
+    <string name="backup_replace_title">¿Reemplazar todos los datos?</string>
+    <string name="backup_replace_message">Se van a borrar los datos actuales de Ritmo TDAH en este teléfono (%1$s) y se reemplazarán por los de la copia. No se puede deshacer.</string>
+    <string name="backup_replace_nothing">Todavía no hay datos en este teléfono, así que no se va a perder nada.</string>
+    <string name="backup_replace_hint">Los widgets de la pantalla de inicio se conservan. Si no estás seguro, primero exportá una copia de los datos actuales.</string>
+    <string name="backup_replace_confirm">Borrar y reemplazar</string>
+    <string name="backup_exported_title">Copia guardada</string>
+    <string name="backup_exported">Se guardó %1$s y también tus ajustes.</string>
+    <string name="backup_exported_empty">Se guardaron tus ajustes. Todavía no hay tareas ni listas.</string>
+    <string name="backup_merged_title">Copia combinada</string>
     <string name="backup_merged_added">Added %1$s.</string>
-    <string name="backup_merged_nothing">Everything in the backup was already here; nothing was added.</string>
+    <string name="backup_merged_nothing">Todo lo de la copia ya estaba acá; no se agregó nada.</string>
     <string name="backup_merged_skipped">Skipped as already present: %1$s.</string>
-    <string name="backup_replaced_title">Backup restored</string>
+    <string name="backup_replaced_title">Copia restaurada</string>
     <string name="backup_replaced">Restored %1$s.</string>
-    <string name="backup_replaced_empty">The backup was empty, so Taskfern is now empty too.</string>
+    <string name="backup_replaced_empty">La copia estaba vacía, así que Ritmo TDAH también quedó vacío.</string>
     <plurals name="backup_calendar_done">
-        <item quantity="one">Calendar file saved with %d task</item>
-        <item quantity="other">Calendar file saved with %d tasks</item>
+        <item quantity="one">Se guardó el archivo de calendario con %d tarea</item>
+        <item quantity="other">Se guardó el archivo de calendario con %d tareas</item>
     </plurals>
-    <string name="backup_calendar_empty">Calendar file saved. No open tasks have a due date yet.</string>
-
-    <string name="backup_error_not_json_title">This isn’t a backup file</string>
-    <string name="backup_error_not_json">The file is empty or isn’t JSON. Choose the .json file that Taskfern exported. Nothing was changed.</string>
-    <string name="backup_error_format_title">Not a Taskfern backup</string>
-    <string name="backup_error_format">The file is JSON, but it wasn’t made by Taskfern’s export. Nothing was changed.</string>
-    <string name="backup_error_newer_title">Made by a newer Taskfern</string>
-    <string name="backup_error_newer">This backup uses format version %1$d, and this app reads up to version %2$d. Update Taskfern and try again. Nothing was changed.</string>
-    <string name="backup_error_invalid_title">The backup is damaged</string>
-    <string name="backup_error_invalid">Some data is missing, has unexpected values or points to things that aren’t in the file. Nothing was changed.</string>
-    <string name="backup_error_unreadable_title">Couldn’t read the file</string>
-    <string name="backup_error_unreadable">Android couldn’t open it. If the file is in a cloud folder, make sure it has finished downloading. Nothing was changed.</string>
-    <string name="backup_error_write_title">Couldn’t save the file</string>
-    <string name="backup_error_write">Try another folder or check that there’s free space.</string>
-    <string name="backup_error_import_title">Restore failed</string>
-    <string name="backup_error_import">Something went wrong while restoring, so the change was rolled back. Your data is as it was.</string>
-
+    <string name="backup_calendar_empty">Se guardó el archivo de calendario. Todavía no hay tareas pendientes con fecha.</string>
+    <string name="backup_error_not_json_title">Este no parece un archivo de respaldo</string>
+    <string name="backup_error_not_json">El archivo está vacío o no es JSON. Elegí el archivo .json exportado por Ritmo TDAH. No se cambió nada.</string>
+    <string name="backup_error_format_title">No es una copia de Ritmo TDAH</string>
+    <string name="backup_error_format">El archivo es JSON, pero no lo creó la función de exportación de Ritmo TDAH. No se cambió nada.</string>
+    <string name="backup_error_newer_title">La copia se creó con una versión más nueva</string>
+    <string name="backup_error_newer">Esta copia usa el formato %1$d y la app puede leer hasta la versión %2$d. Actualizá Ritmo TDAH e intentá de nuevo. No se cambió nada.</string>
+    <string name="backup_error_invalid_title">La copia está dañada</string>
+    <string name="backup_error_invalid">Faltan datos o hay valores inesperados. No se cambió nada.</string>
+    <string name="backup_error_unreadable_title">No se pudo leer el archivo</string>
+    <string name="backup_error_unreadable">Android no pudo abrirlo. Si está en una carpeta en la nube, esperá a que termine de descargarse. No se cambió nada.</string>
+    <string name="backup_error_write_title">No se pudo guardar el archivo</string>
+    <string name="backup_error_write">Probá otra carpeta o revisá que haya espacio disponible.</string>
+    <string name="backup_error_import_title">No se pudo restaurar</string>
+    <string name="backup_error_import">Hubo un problema al restaurar y se deshizo el cambio. Tus datos quedaron como estaban.</string>
     <plurals name="backup_count_tasks">
-        <item quantity="one">%d task</item>
-        <item quantity="other">%d tasks</item>
+        <item quantity="one">%d tarea</item>
+        <item quantity="other">%d tareas</item>
     </plurals>
     <plurals name="backup_count_lists">
-        <item quantity="one">%d task list</item>
-        <item quantity="other">%d task lists</item>
+        <item quantity="one">%d lista de tareas</item>
+        <item quantity="other">%d listas de tareas</item>
     </plurals>
     <plurals name="backup_count_subtasks">
-        <item quantity="one">%d checklist step</item>
-        <item quantity="other">%d checklist steps</item>
+        <item quantity="one">%d paso de lista</item>
+        <item quantity="other">%d pasos de lista</item>
     </plurals>
     <plurals name="backup_count_reminders">
-        <item quantity="one">%d reminder</item>
-        <item quantity="other">%d reminders</item>
+        <item quantity="one">%d recordatorio</item>
+        <item quantity="other">%d recordatorios</item>
     </plurals>
     <plurals name="backup_count_shopping_lists">
-        <item quantity="one">%d shopping list</item>
-        <item quantity="other">%d shopping lists</item>
+        <item quantity="one">%d lista de compras</item>
+        <item quantity="other">%d listas de compras</item>
     </plurals>
     <plurals name="backup_count_shopping_items">
-        <item quantity="one">%d shopping item</item>
-        <item quantity="other">%d shopping items</item>
+        <item quantity="one">%d artículo de compra</item>
+        <item quantity="other">%d artículos de compra</item>
     </plurals>
     <plurals name="backup_count_routines">
-        <item quantity="one">%d routine</item>
-        <item quantity="other">%d routines</item>
+        <item quantity="one">%d rutina</item>
+        <item quantity="other">%d rutinas</item>
     </plurals>
     <plurals name="backup_count_routine_steps">
-        <item quantity="one">%d routine step</item>
-        <item quantity="other">%d routine steps</item>
+        <item quantity="one">%d paso de rutina</item>
+        <item quantity="other">%d pasos de rutina</item>
     </plurals>
     <plurals name="backup_count_templates">
-        <item quantity="one">%d template</item>
-        <item quantity="other">%d templates</item>
+        <item quantity="one">%d plantilla</item>
+        <item quantity="other">%d plantillas</item>
     </plurals>
     <plurals name="backup_count_focus">
-        <item quantity="one">%d focus session</item>
-        <item quantity="other">%d focus sessions</item>
+        <item quantity="one">%d sesión de enfoque</item>
+        <item quantity="other">%d sesiones de enfoque</item>
     </plurals>
     <plurals name="backup_count_history">
-        <item quantity="one">%d history entry</item>
-        <item quantity="other">%d history entries</item>
+        <item quantity="one">%d entrada del historial</item>
+        <item quantity="other">%d entradas del historial</item>
     </plurals>
     <plurals name="backup_count_suggestions">
-        <item quantity="one">%d remembered shopping item</item>
-        <item quantity="other">%d remembered shopping items</item>
+        <item quantity="one">%d artículo recordado de compras</item>
+        <item quantity="other">%d artículos recordados de compras</item>
     </plurals>
 </resources>
