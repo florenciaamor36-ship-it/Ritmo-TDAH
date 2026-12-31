@@ -40,7 +40,7 @@
     <string name="settings_exact_alarms_on_summary">Reminders arrive at the exact minute you set.</string>
     <string name="settings_exact_alarms_off_summary">Without this permission Android may deliver reminders a few minutes late, especially when the phone is idle.</string>
     <string name="settings_battery">Battery optimisation</string>
-    <string name="settings_battery_summary">Some phones stop background apps aggressively. If reminders arrive late or not at all, set Taskfern to “Unrestricted” or “Not optimised” in the battery settings.</string>
+    <string name="settings_battery_summary">Algunos teléfonos detienen apps en segundo plano. Si los avisos llegan tarde o no llegan, elegí “Sin restricciones” o “No optimizar” para Ritmo TDAH en los ajustes de batería.</string>
     <string name="settings_battery_open">Battery settings</string>
     <string name="settings_status_allowed">Allowed</string>
     <string name="settings_status_not_allowed">Not allowed</string>
@@ -91,7 +91,7 @@
     <string name="settings_dock">Show the edge dock</string>
     <string name="settings_dock_summary">A small tab at the side of the screen. Tap it on the home screen or in any app to see today’s tasks, tick them off or add one.</string>
     <string name="settings_dock_permission">Display over other apps</string>
-    <string name="settings_dock_permission_summary">Android needs your permission for the tab: tap Allow, choose Taskfern in the list and turn it on. Taskfern only draws the tab; it can’t see or read other apps.</string>
+    <string name="settings_dock_permission_summary">Android necesita tu permiso para mostrar la pestaña. Elegí Ritmo TDAH en la lista y activalo. La app solo dibuja la pestaña; no lee el contenido de otras apps.</string>
     <string name="settings_dock_side">Side</string>
     <string name="settings_dock_side_summary">Drag the tab up or down to move it. It hides in landscape on phones.</string>
     <string name="settings_dock_left">Left</string>
@@ -108,7 +108,7 @@
     <string name="settings_automation_renew_title">Create a new code?</string>
     <string name="settings_automation_renew_message">Apps that still use the old code can’t add tasks until you update them.</string>
     <string name="settings_automation_help">How to set it up</string>
-    <string name="settings_automation_help_summary">Opens the guide on GitHub</string>
+    <string name="settings_automation_help_summary">La guía externa no está disponible en esta versión.</string>
 
     <string name="settings_backup_failed">The last automatic backup failed. Tap to check the folder.</string>
     <string name="settings_backup_summary">Export, automatic backups, restore and calendar export</string>
@@ -120,25 +120,26 @@
     <string name="settings_archived_summary">Tasks you put away without deleting</string>
     <string name="settings_insights_summary">A calm look at what you got done</string>
     <string name="settings_focus_summary">A simple timer for one thing at a time</string>
-    <string name="settings_about_summary">Version, privacy, licences</string>
+    <string name="settings_about_summary">Versión, privacidad y licencias</string>
 
     <!-- About -->
-    <string name="about_title">About</string>
-    <string name="about_name">Taskfern</string>
-    <string name="about_version">Version %1$s (%2$d)</string>
-    <string name="about_privacy_title">Privacy</string>
-    <string name="about_privacy">Taskfern works offline. There is no account, no ads and no trackers. The only time it goes online is the optional update check: if you turn it on, it asks GitHub for the newest version number at most once a day, and nothing about you or your tasks is sent. Your tasks, lists and routines stay on this phone unless you export a backup or choose a folder for automatic backups.</string>
+    <string name="about_title">Acerca de</string>
+    <string name="about_name">Ritmo TDAH</string>
+    <string name="about_version">Versión %1$s (%2$d)</string>
+    <string name="about_privacy_title">Privacidad</string>
+    <string name="about_privacy">Ritmo TDAH está pensada para funcionar sin conexión. Tus tareas, listas y rutinas se guardan en este teléfono, salvo que elijas exportar una copia o una carpeta de respaldo.</string>
     <string name="about_project">Project</string>
     <string name="about_source">Source code</string>
     <string name="about_releases">Releases</string>
     <string name="about_issues">Report a problem or suggest an idea</string>
     <string name="about_no_browser">No browser is installed to open this link.</string>
-    <string name="about_license_title">Licence</string>
-    <string name="about_license">Taskfern is free software under the MIT License.\nCopyright © 2026 riyadmondol2006.</string>
-    <string name="about_oss_title">Open-source licences</string>
-    <string name="about_oss_intro">Taskfern is built with these open-source libraries, each published under the Apache License 2.0.</string>
+    <string name="about_license_title">Licencias y créditos</string>
+    <string name="about_license">Ritmo TDAH se basa en Taskfern, software bajo licencia MIT. Se conserva el aviso de copyright y permiso de MIT en el código fuente.\nMarca y adaptación: La Clave Argentina.</string>
+    <string name="about_brand_credit">Desarrollado y adaptado por La Clave Argentina.</string>
+    <string name="about_oss_title">Bibliotecas de código abierto</string>
+    <string name="about_oss_intro">Esta app incluye bibliotecas de software con sus propias licencias. Los avisos y textos legales se conservan en el código fuente.</string>
     <string name="about_apache">Apache-2.0</string>
-    <string name="about_apache_full">Apache License, Version 2.0</string>
+    <string name="about_apache_full">Licencia Apache, versión 2.0</string>
     <string name="settings_section_widgets">Home-screen widgets</string>
     <string name="settings_widgets_explain">Tap a widget to place it on your home screen. You can also long-press the home screen and choose Widgets.</string>
     <string name="settings_widgets_unsupported">Your launcher can\'t add widgets from here. Long-press the home screen, choose Widgets and look for Taskfern.</string>
