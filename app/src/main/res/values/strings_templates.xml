@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="templates_title">Templates</string>
-    <string name="templates_intro">Start a task list, shopping list or routine from a template. Edit them to fit the way you work.</string>
-    <string name="templates_kind_tasks">Task lists</string>
-    <string name="templates_kind_shopping">Shopping lists</string>
-    <string name="templates_kind_routine">Routines</string>
-    <string name="templates_kind_tasks_short">Tasks</string>
-    <string name="templates_kind_shopping_short">Shopping</string>
-    <string name="templates_kind_routine_short">Routine</string>
+    <string name="templates_title">Plantillas</string>
+    <string name="templates_intro">Empezá una lista de tareas, compras o una rutina desde una plantilla. Después adaptala a tu manera.</string>
+    <string name="templates_kind_tasks">Listas de tareas</string>
+    <string name="templates_kind_shopping">Listas de compras</string>
+    <string name="templates_kind_routine">Rutinas</string>
+    <string name="templates_kind_tasks_short">Tareas</string>
+    <string name="templates_kind_shopping_short">Compras</string>
+    <string name="templates_kind_routine_short">Rutina</string>
     <plurals name="templates_item_count">
-        <item quantity="one">%d item</item>
-        <item quantity="other">%d items</item>
+        <item quantity="one">%d elemento</item>
+        <item quantity="other">%d elementos</item>
     </plurals>
-    <string name="templates_use">Use</string>
-    <string name="templates_use_failed">Couldn’t create from this template.</string>
-    <string name="templates_new">New template</string>
-    <string name="templates_edit">Edit template</string>
-    <string name="templates_name">Name</string>
+    <string name="templates_use">Usar</string>
+    <string name="templates_use_failed">No se pudo crear desde esta plantilla.</string>
+    <string name="templates_new">Nueva plantilla</string>
+    <string name="templates_edit">Editar plantilla</string>
+    <string name="templates_name">Nombre</string>
     <string name="templates_emoji">Emoji</string>
-    <string name="templates_kind">Creates a</string>
-    <string name="templates_items">Items</string>
-    <string name="templates_items_hint">One item per line</string>
-    <string name="templates_delete_title">Delete template?</string>
-    <string name="templates_delete_message">“%1$s” will be removed. Lists and routines already made from it stay as they are.</string>
-    <string name="templates_empty_title">No templates</string>
-    <string name="templates_empty_message">Create one with the button below.</string>
+    <string name="templates_kind">Crear una</string>
+    <string name="templates_items">Elementos</string>
+    <string name="templates_items_hint">Un elemento por renglón</string>
+    <string name="templates_delete_title">¿Eliminar la plantilla?</string>
+    <string name="templates_delete_message">Se va a quitar «%1$s». Las listas y rutinas creadas desde ella no cambian.</string>
+    <string name="templates_empty_title">Todavía no hay plantillas</string>
+    <string name="templates_empty_message">Creá una con el botón de abajo.</string>
 </resources>
