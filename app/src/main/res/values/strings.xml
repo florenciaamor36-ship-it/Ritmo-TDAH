@@ -189,4 +189,8 @@
     <string name="shortcut_shopping_short">Compras</string>
     <string name="shortcut_shopping_long">Abrir listas de compras</string>
     <string name="share_target_label">Agregar a Ritmo TDAH</string>
+    <string name="notification_intro_title">Recordatorios que te acompañan</string>
+    <string name="notification_intro_body">Ritmo TDAH puede avisarte de tareas y rutinas. Vos elegís si querés permitir notificaciones; Android va a mostrar su pedido de permiso. También podés decidirlo más tarde en Ajustes.</string>
+    <string name="notification_intro_enable">Activar avisos</string>
+    <string name="notification_intro_later">Ahora no</string>
 </resources>
