@@ -1,63 +1,63 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- app_name comes from the build type (resValue) so debug builds are distinguishable. -->
-    <string name="app_tagline">Offline to-do list, daily planner &amp; reminders</string>
+    <string name="app_tagline">Organizá el día a tu ritmo, incluso sin conexión</string>
 
     <!-- Days -->
-    <string name="today">Today</string>
-    <string name="tomorrow">Tomorrow</string>
-    <string name="yesterday">Yesterday</string>
-    <string name="no_date">No date</string>
-    <string name="overdue">Overdue</string>
+    <string name="today">Hoy</string>
+    <string name="tomorrow">Mañana</string>
+    <string name="yesterday">Ayer</string>
+    <string name="no_date">Sin fecha</string>
+    <string name="overdue">Atrasadas</string>
 
     <!-- Navigation -->
-    <string name="nav_today">Today</string>
-    <string name="nav_tasks">Tasks</string>
-    <string name="nav_calendar">Calendar</string>
-    <string name="nav_shopping">Shopping</string>
-    <string name="nav_routines">Routines</string>
-    <string name="nav_settings">Settings</string>
-    <string name="nav_search">Search</string>
+    <string name="nav_today">Hoy</string>
+    <string name="nav_tasks">Tareas</string>
+    <string name="nav_calendar">Calendario</string>
+    <string name="nav_shopping">Compras</string>
+    <string name="nav_routines">Rutinas</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="nav_search">Buscar</string>
 
     <!-- Smart views -->
-    <string name="view_inbox">Inbox</string>
-    <string name="view_today">Today</string>
-    <string name="view_tomorrow">Tomorrow</string>
-    <string name="view_this_week">This week</string>
-    <string name="view_upcoming">Upcoming</string>
-    <string name="view_overdue">Overdue</string>
-    <string name="view_important">Important</string>
-    <string name="view_no_date">No due date</string>
-    <string name="view_completed">Completed</string>
-    <string name="view_recent">Recently created</string>
-    <string name="view_all">All tasks</string>
-    <string name="view_trash">Recently deleted</string>
-    <string name="view_archived">Archived</string>
+    <string name="view_inbox">Bandeja</string>
+    <string name="view_today">Hoy</string>
+    <string name="view_tomorrow">Mañana</string>
+    <string name="view_this_week">Esta semana</string>
+    <string name="view_upcoming">Próximas</string>
+    <string name="view_overdue">Atrasadas</string>
+    <string name="view_important">Importantes</string>
+    <string name="view_no_date">Sin fecha límite</string>
+    <string name="view_completed">Completadas</string>
+    <string name="view_recent">Creadas recientemente</string>
+    <string name="view_all">Todas las tareas</string>
+    <string name="view_trash">Eliminadas recientemente</string>
+    <string name="view_archived">Archivadas</string>
 
     <!-- Common actions -->
-    <string name="action_add">Add</string>
-    <string name="action_add_task">Add task</string>
-    <string name="action_save">Save</string>
-    <string name="action_cancel">Cancel</string>
-    <string name="action_delete">Delete</string>
-    <string name="action_delete_forever">Delete forever</string>
-    <string name="action_restore">Restore</string>
-    <string name="action_undo">Undo</string>
-    <string name="action_done">Done</string>
-    <string name="action_close">Close</string>
-    <string name="action_edit">Edit</string>
-    <string name="action_rename">Rename</string>
-    <string name="action_duplicate">Duplicate</string>
-    <string name="action_archive">Archive</string>
-    <string name="action_unarchive">Unarchive</string>
-    <string name="action_pin">Pin</string>
-    <string name="action_unpin">Unpin</string>
-    <string name="action_move">Move to list</string>
-    <string name="action_reschedule">Reschedule</string>
-    <string name="action_complete">Complete</string>
-    <string name="action_reopen">Mark as not done</string>
+    <string name="action_add">Agregar</string>
+    <string name="action_add_task">Nueva tarea</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_delete_forever">Eliminar para siempre</string>
+    <string name="action_restore">Restaurar</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="action_done">Listo</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_rename">Cambiar nombre</string>
+    <string name="action_duplicate">Duplicar</string>
+    <string name="action_archive">Archivar</string>
+    <string name="action_unarchive">Desarchivar</string>
+    <string name="action_pin">Fijar</string>
+    <string name="action_unpin">Desfijar</string>
+    <string name="action_move">Mover a una lista</string>
+    <string name="action_reschedule">Cambiar fecha</string>
+    <string name="action_complete">Completar</string>
+    <string name="action_reopen">Marcar como pendiente</string>
     <!-- %1$s is a short length such as "15 min" or "1 hour" -->
-    <string name="action_snooze_for">Snooze %1$s</string>
+    <string name="action_snooze_for">Posponer %1$s</string>
     <plurals name="duration_minutes">
         <item quantity="one">%d min</item>
         <item quantity="other">%d min</item>
@@ -66,27 +66,27 @@
         <item quantity="one">%d hour</item>
         <item quantity="other">%d hours</item>
     </plurals>
-    <string name="action_tomorrow">Tomorrow</string>
-    <string name="action_select_all">Select all</string>
-    <string name="action_share">Share</string>
-    <string name="action_more">More options</string>
-    <string name="action_back">Back</string>
-    <string name="action_clear">Clear</string>
-    <string name="action_open">Open</string>
-    <string name="action_skip_occurrence">Skip this occurrence</string>
-    <string name="action_end_series">Stop repeating</string>
-    <string name="action_pause_series">Pause repeating</string>
-    <string name="action_resume_series">Resume repeating</string>
-    <string name="action_empty_trash">Empty trash</string>
-    <string name="action_priority">Priority</string>
+    <string name="action_tomorrow">Mañana</string>
+    <string name="action_select_all">Seleccionar todo</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_more">Más opciones</string>
+    <string name="action_back">Volver</string>
+    <string name="action_clear">Borrar</string>
+    <string name="action_open">Abrir</string>
+    <string name="action_skip_occurrence">Omitir esta vez</string>
+    <string name="action_end_series">Dejar de repetir</string>
+    <string name="action_pause_series">Pausar repetición</string>
+    <string name="action_resume_series">Reanudar repetición</string>
+    <string name="action_empty_trash">Vaciar eliminadas</string>
+    <string name="action_priority">Prioridad</string>
 
     <!-- Snackbars -->
-    <string name="snack_completed">Completed “%1$s”</string>
-    <string name="snack_completed_next">Done · next on %1$s</string>
-    <string name="snack_deleted">Moved to Recently deleted</string>
-    <string name="snack_restored">Restored</string>
-    <string name="snack_skipped">Skipped · next on %1$s</string>
-    <string name="snack_task_added">Task added</string>
+    <string name="snack_completed">Completaste «%1$s»</string>
+    <string name="snack_completed_next">Listo · próxima: %1$s</string>
+    <string name="snack_deleted">Se movió a eliminadas</string>
+    <string name="snack_restored">Se restauró</string>
+    <string name="snack_skipped">Se omitió · próxima: %1$s</string>
+    <string name="snack_task_added">Tarea agregada</string>
     <plurals name="snack_completed_many">
         <item quantity="one">%d task completed</item>
         <item quantity="other">%d tasks completed</item>
@@ -101,22 +101,22 @@
     </plurals>
 
     <!-- States -->
-    <string name="state_done">Done</string>
-    <string name="state_not_done">Not done</string>
-    <string name="paused">Paused</string>
-    <string name="pinned">Pinned</string>
+    <string name="state_done">Hecha</string>
+    <string name="state_not_done">Pendiente</string>
+    <string name="paused">En pausa</string>
+    <string name="pinned">Fijada</string>
 
     <!-- Plans: tasks for a week, month or year -->
-    <string name="view_plans">Plans</string>
-    <string name="plan_this_week">This week</string>
-    <string name="plan_next_week">Next week</string>
-    <string name="plan_week_of">Week of %1$s</string>
-    <string name="plan_this_month">This month</string>
-    <string name="plan_next_month">Next month</string>
-    <string name="plan_this_year">This year</string>
-    <string name="plan_next_year">Next year</string>
-    <string name="plan_for">Plan for</string>
-    <string name="plan_for_explain">No fixed day: do it any time in that week, month or year. It shows under Plans and becomes overdue only when the period ends.</string>
+    <string name="view_plans">Planes</string>
+    <string name="plan_this_week">Esta semana</string>
+    <string name="plan_next_week">La semana que viene</string>
+    <string name="plan_week_of">Semana del %1$s</string>
+    <string name="plan_this_month">Este mes</string>
+    <string name="plan_next_month">El mes que viene</string>
+    <string name="plan_this_year">Este año</string>
+    <string name="plan_next_year">El año que viene</string>
+    <string name="plan_for">Planificar para</string>
+    <string name="plan_for_explain">Sin día fijo: podés hacerlo cuando quieras durante esa semana, mes o año. Aparece en Planes y queda atrasada cuando termina ese período.</string>
 
     <!-- Streaks -->
     <plurals name="streak_in_a_row">
@@ -127,18 +127,18 @@
         <item quantity="one">%d-day streak</item>
         <item quantity="other">%d-day streak</item>
     </plurals>
-    <string name="streak_best">Best %1$d</string>
-    <string name="streak_history_description">Done %1$d of the last %2$d times</string>
-    <string name="streak_restart_hint">Complete the next one on time to start a new streak.</string>
+    <string name="streak_best">Mejor racha: %1$d</string>
+    <string name="streak_history_description">Hechas %1$d de las últimas %2$d veces</string>
+    <string name="streak_restart_hint">Completá la próxima a tiempo para empezar una racha nueva.</string>
 
     <!-- Priority -->
-    <string name="priority_none">No priority</string>
-    <string name="priority_low">Low</string>
-    <string name="priority_medium">Medium</string>
-    <string name="priority_high">High</string>
+    <string name="priority_none">Sin prioridad</string>
+    <string name="priority_low">Baja</string>
+    <string name="priority_medium">Media</string>
+    <string name="priority_high">Alta</string>
 
     <!-- Reminders -->
-    <string name="reminder_at_due">At due time</string>
+    <string name="reminder_at_due">A la hora indicada</string>
     <plurals name="reminder_minutes_before">
         <item quantity="one">%d minute before</item>
         <item quantity="other">%d minutes before</item>
@@ -155,11 +155,11 @@
 
     <!-- Notification channels -->
     <string name="channel_reminders">Recordatorios de tareas</string>
-    <string name="channel_reminders_desc">Avisos para las tareas en el horario que elegiste</string>
+    <string name="channel_reminders_desc">Avisos de tareas en el horario que elegiste</string>
     <string name="channel_routines">Recordatorios de rutinas</string>
-    <string name="channel_routines_desc">Un aviso cuando está por empezar una rutina</string>
+    <string name="channel_routines_desc">Un aviso antes de que empiece una rutina</string>
     <string name="channel_agenda">Resumen diario</string>
-    <string name="channel_agenda_desc">Un resumen tranquilo de la jornada por la mañana (desactivado por defecto)</string>
+    <string name="channel_agenda_desc">Un resumen tranquilo de la jornada por la mañana (desactivado al principio)</string>
     <string name="channel_focus">Temporizador de enfoque</string>
     <string name="channel_focus_desc">Te avisa cuando termina una sesión de enfoque</string>
     <plurals name="agenda_title">
@@ -177,16 +177,16 @@
     </plurals>
 
     <!-- Focus -->
-    <string name="focus_done_title">Sesión de enfoque terminada</string>
-    <string name="focus_done_text">%1$d minutes of focus. Momento de hacer una pausa breve.</string>
-    <string name="focus_done_text_task">%1$d minutes on “%2$s”. Momento de hacer una pausa breve.</string>
+    <string name="focus_done_title">Terminó tu sesión de enfoque</string>
+    <string name="focus_done_text">Te enfocaste %1$d minutos. Momento de hacer una pausa breve.</string>
+    <string name="focus_done_text_task">Estuviste %1$d minutos con «%2$s». Momento de hacer una pausa breve.</string>
 
     <!-- Launcher shortcuts -->
     <string name="shortcut_add_task_short">Nueva tarea</string>
     <string name="shortcut_add_task_long">Agregar una tarea</string>
-    <string name="shortcut_today_short">Today</string>
+    <string name="shortcut_today_short">Hoy</string>
     <string name="shortcut_today_long">Abrir Hoy</string>
-    <string name="shortcut_shopping_short">Shopping</string>
+    <string name="shortcut_shopping_short">Compras</string>
     <string name="shortcut_shopping_long">Abrir listas de compras</string>
     <string name="share_target_label">Agregar a Ritmo TDAH</string>
 </resources>
