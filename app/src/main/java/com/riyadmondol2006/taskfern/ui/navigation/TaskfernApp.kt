@@ -55,6 +55,7 @@ import androidx.navigation.toRoute
 import com.riyadmondol2006.taskfern.R
 import com.riyadmondol2006.taskfern.ui.calendar.CalendarScreen
 import com.riyadmondol2006.taskfern.ui.common.LocalSnackbarHost
+import com.riyadmondol2006.taskfern.ui.common.NotificationWelcomePrompt
 import com.riyadmondol2006.taskfern.ui.editor.TaskEditorScreen
 import com.riyadmondol2006.taskfern.ui.focus.FocusScreen
 import com.riyadmondol2006.taskfern.ui.quickadd.QuickAddDefaults
@@ -208,6 +209,8 @@ fun TaskfernAppRoot(pendingDeepLink: Uri?, onDeepLinkHandled: () -> Unit) {
         quickAdd?.let { defaults ->
             QuickAddSheet(defaults = defaults, onDismiss = { quickAdd = null })
         }
+        // Explain and request the notification runtime permission on first open (Android 13+).
+        NotificationWelcomePrompt()
         // Update question and popup, above every screen.
         UpdatePrompts()
     }
