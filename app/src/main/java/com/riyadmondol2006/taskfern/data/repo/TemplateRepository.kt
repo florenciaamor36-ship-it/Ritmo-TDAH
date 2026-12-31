@@ -52,36 +52,36 @@ class TemplateRepository(
     companion object {
         val BUILTINS = listOf(
             TemplateEntity(
-                kind = TemplateKind.SHOPPING, name = "Weekly groceries", emoji = "🛒", builtin = true, position = 0,
-                items = "Milk\nEggs\nBread\nBananas\nApples\nTomatoes\nOnions\nRice\nCheese\nCoffee",
+                kind = TemplateKind.SHOPPING, name = "Compras semanales", emoji = "🛒", builtin = true, position = 0,
+                items = "Leche\nHuevos\nPan\nBananas\nManzanas\nTomates\nCebollas\nArroz\nQueso\nCafé",
             ),
             TemplateEntity(
-                kind = TemplateKind.TASKS, name = "Packing", emoji = "🧳", builtin = true, position = 1,
-                items = "Passport / ID\nPhone charger\nToothbrush & toothpaste\nMedication\nClothes for each day\n" +
-                    "Sleepwear\nRain jacket\nHeadphones\nTravel documents\nSnacks for the journey",
+                kind = TemplateKind.TASKS, name = "Preparar el viaje", emoji = "🧳", builtin = true, position = 1,
+                items = "Pasaporte o DNI\nCargador del teléfono\nCepillo y pasta de dientes\nMedicamentos\nRopa para cada día\n" +
+                    "Ropa para dormir\nCampera impermeable\nAuriculares\nDocumentos del viaje\nAlgo para picar en el camino",
             ),
             TemplateEntity(
-                kind = TemplateKind.TASKS, name = "House cleaning", emoji = "🧽", builtin = true, position = 2,
-                items = "Dust surfaces\nVacuum floors\nMop kitchen and bathroom\nClean bathroom sink and mirror\n" +
-                    "Change bed sheets\nTake out recycling\nWipe kitchen counters\nWater plants",
+                kind = TemplateKind.TASKS, name = "Limpieza de casa", emoji = "🧽", builtin = true, position = 2,
+                items = "Sacar el polvo\nAspirar los pisos\nPasar el trapo en cocina y baño\nLimpiar la pileta y el espejo del baño\n" +
+                    "Cambiar las sábanas\nSacar los reciclables\nLimpiar la mesada\nRegar las plantas",
             ),
             TemplateEntity(
-                kind = TemplateKind.TASKS, name = "Weekly planning", emoji = "🗓️", builtin = true, position = 3,
-                items = "Review last week\nCheck calendar for the coming week\nPick three priorities\n" +
-                    "Plan meals\nSchedule exercise\nClear the inbox list",
+                kind = TemplateKind.TASKS, name = "Planificar la semana", emoji = "🗓️", builtin = true, position = 3,
+                items = "Repasar la semana pasada\nMirar el calendario de la semana que viene\nElegir tres prioridades\n" +
+                    "Planificar las comidas\nOrganizar los momentos para moverse\nVaciar la bandeja de tareas",
             ),
             TemplateEntity(
-                kind = TemplateKind.TASKS, name = "Study schedule", emoji = "📚", builtin = true, position = 4,
-                items = "Review lecture notes\nRead the next chapter\nDo practice problems\nMake flashcards\n" +
-                    "Revise flashcards\nPrepare questions for class",
+                kind = TemplateKind.TASKS, name = "Plan de estudio", emoji = "📚", builtin = true, position = 4,
+                items = "Repasar los apuntes\nLeer el próximo capítulo\nResolver ejercicios\nHacer tarjetas de estudio\n" +
+                    "Repasar las tarjetas\nPreparar preguntas para la clase",
             ),
             TemplateEntity(
-                kind = TemplateKind.ROUTINE, name = "Morning routine", emoji = "☀️", builtin = true, position = 5,
-                items = "Drink a glass of water\nStretch for 5 minutes\nMake the bed\nReview today's tasks",
+                kind = TemplateKind.ROUTINE, name = "Rutina de la mañana", emoji = "☀️", builtin = true, position = 5,
+                items = "Tomar un vaso de agua\nEstirar durante 5 minutos\nTender la cama\nMirar las tareas de hoy",
             ),
             TemplateEntity(
-                kind = TemplateKind.ROUTINE, name = "Evening wind-down", emoji = "🌙", builtin = true, position = 6,
-                items = "Tidy up for 10 minutes\nPrepare tomorrow\nRead\nScreens off",
+                kind = TemplateKind.ROUTINE, name = "Bajar un cambio a la noche", emoji = "🌙", builtin = true, position = 6,
+                items = "Ordenar durante 10 minutos\nPreparar lo de mañana\nLeer un rato\nDejar las pantallas",
             ),
         )
     }
