@@ -13,7 +13,7 @@
     <string name="update_skip">Omitir esta versión</string>
     <string name="settings_section_updates">Actualizaciones</string>
     <string name="settings_update_auto">Buscar actualizaciones automáticamente</string>
-    <string name="settings_update_auto_summary">Once a day, Ritmo TDAH consulta si hay una versión nueva. No se envía información sobre vos ni tus tareas.</string>
+    <string name="settings_update_auto_summary">Una vez al día, Ritmo TDAH busca si hay una versión nueva. No se envía información sobre vos ni tus tareas.</string>
     <string name="settings_update_check_now">Buscar ahora</string>
     <string name="settings_update_checking">Buscando…</string>
     <string name="settings_update_last_checked">Última búsqueda: %1$s</string>
