@@ -1,16 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- app_name comes from the build type (resValue) so debug builds are distinguishable. -->
     <string name="app_tagline">Organizá el día a tu ritmo, incluso sin conexión</string>
-
-    <!-- Days -->
     <string name="today">Hoy</string>
     <string name="tomorrow">Mañana</string>
     <string name="yesterday">Ayer</string>
     <string name="no_date">Sin fecha</string>
     <string name="overdue">Atrasadas</string>
-
-    <!-- Navigation -->
     <string name="nav_today">Hoy</string>
     <string name="nav_tasks">Tareas</string>
     <string name="nav_calendar">Calendario</string>
@@ -18,8 +13,6 @@
     <string name="nav_routines">Rutinas</string>
     <string name="nav_settings">Ajustes</string>
     <string name="nav_search">Buscar</string>
-
-    <!-- Smart views -->
     <string name="view_inbox">Bandeja</string>
     <string name="view_today">Hoy</string>
     <string name="view_tomorrow">Mañana</string>
@@ -33,8 +26,6 @@
     <string name="view_all">Todas las tareas</string>
     <string name="view_trash">Eliminadas recientemente</string>
     <string name="view_archived">Archivadas</string>
-
-    <!-- Common actions -->
     <string name="action_add">Agregar</string>
     <string name="action_add_task">Nueva tarea</string>
     <string name="action_save">Guardar</string>
@@ -56,15 +47,14 @@
     <string name="action_reschedule">Cambiar fecha</string>
     <string name="action_complete">Completar</string>
     <string name="action_reopen">Marcar como pendiente</string>
-    <!-- %1$s is a short length such as "15 min" or "1 hour" -->
     <string name="action_snooze_for">Posponer %1$s</string>
     <plurals name="duration_minutes">
         <item quantity="one">%d min</item>
         <item quantity="other">%d min</item>
     </plurals>
     <plurals name="duration_hours">
-        <item quantity="one">%d hour</item>
-        <item quantity="other">%d hours</item>
+        <item quantity="one">%d hora</item>
+        <item quantity="other">%d horas</item>
     </plurals>
     <string name="action_tomorrow">Mañana</string>
     <string name="action_select_all">Seleccionar todo</string>
@@ -79,8 +69,6 @@
     <string name="action_resume_series">Reanudar repetición</string>
     <string name="action_empty_trash">Vaciar eliminadas</string>
     <string name="action_priority">Prioridad</string>
-
-    <!-- Snackbars -->
     <string name="snack_completed">Completaste «%1$s»</string>
     <string name="snack_completed_next">Listo · próxima: %1$s</string>
     <string name="snack_deleted">Se movió a eliminadas</string>
@@ -88,25 +76,21 @@
     <string name="snack_skipped">Se omitió · próxima: %1$s</string>
     <string name="snack_task_added">Tarea agregada</string>
     <plurals name="snack_completed_many">
-        <item quantity="one">%d task completed</item>
-        <item quantity="other">%d tasks completed</item>
+        <item quantity="one">%d tarea completada</item>
+        <item quantity="other">%d tareas completadas</item>
     </plurals>
     <plurals name="snack_deleted_many">
-        <item quantity="one">%d task moved to Recently deleted</item>
-        <item quantity="other">%d tasks moved to Recently deleted</item>
+        <item quantity="one">%d tarea movida a Eliminadas recientemente</item>
+        <item quantity="other">%d tareas movidas a Eliminadas recientemente</item>
     </plurals>
     <plurals name="selected_count">
-        <item quantity="one">%d selected</item>
-        <item quantity="other">%d selected</item>
+        <item quantity="one">%d seleccionada</item>
+        <item quantity="other">%d seleccionadas</item>
     </plurals>
-
-    <!-- States -->
     <string name="state_done">Hecha</string>
     <string name="state_not_done">Pendiente</string>
     <string name="paused">En pausa</string>
     <string name="pinned">Fijada</string>
-
-    <!-- Plans: tasks for a week, month or year -->
     <string name="view_plans">Planes</string>
     <string name="plan_this_week">Esta semana</string>
     <string name="plan_next_week">La semana que viene</string>
@@ -117,43 +101,35 @@
     <string name="plan_next_year">El año que viene</string>
     <string name="plan_for">Planificar para</string>
     <string name="plan_for_explain">Sin día fijo: podés hacerlo cuando quieras durante esa semana, mes o año. Aparece en Planes y queda atrasada cuando termina ese período.</string>
-
-    <!-- Streaks -->
     <plurals name="streak_in_a_row">
-        <item quantity="one">%d in a row</item>
-        <item quantity="other">%d in a row</item>
+        <item quantity="one">%d seguida</item>
+        <item quantity="other">%d seguidas</item>
     </plurals>
     <plurals name="streak_days">
-        <item quantity="one">%d-day streak</item>
-        <item quantity="other">%d-day streak</item>
+        <item quantity="one">racha de %d día</item>
+        <item quantity="other">racha de %d días</item>
     </plurals>
     <string name="streak_best">Mejor racha: %1$d</string>
     <string name="streak_history_description">Hechas %1$d de las últimas %2$d veces</string>
     <string name="streak_restart_hint">Completá la próxima a tiempo para empezar una racha nueva.</string>
-
-    <!-- Priority -->
     <string name="priority_none">Sin prioridad</string>
     <string name="priority_low">Baja</string>
     <string name="priority_medium">Media</string>
     <string name="priority_high">Alta</string>
-
-    <!-- Reminders -->
     <string name="reminder_at_due">A la hora indicada</string>
     <plurals name="reminder_minutes_before">
-        <item quantity="one">%d minute before</item>
-        <item quantity="other">%d minutes before</item>
+        <item quantity="one">%d minuto antes</item>
+        <item quantity="other">%d minutos antes</item>
     </plurals>
     <plurals name="reminder_hours_before">
-        <item quantity="one">%d hour before</item>
-        <item quantity="other">%d hours before</item>
+        <item quantity="one">%d hora antes</item>
+        <item quantity="other">%d horas antes</item>
     </plurals>
     <plurals name="reminder_days_before">
-        <item quantity="one">%d day before</item>
-        <item quantity="other">%d days before</item>
+        <item quantity="one">%d día antes</item>
+        <item quantity="other">%d días antes</item>
     </plurals>
     <string name="notification_reminder_fallback">Recordatorio de Ritmo TDAH</string>
-
-    <!-- Notification channels -->
     <string name="channel_reminders">Recordatorios de tareas</string>
     <string name="channel_reminders_desc">Avisos de tareas en el horario que elegiste</string>
     <string name="channel_routines">Recordatorios de rutinas</string>
@@ -163,25 +139,21 @@
     <string name="channel_focus">Temporizador de enfoque</string>
     <string name="channel_focus_desc">Te avisa cuando termina una sesión de enfoque</string>
     <plurals name="agenda_title">
-        <item quantity="one">%d task for today</item>
-        <item quantity="other">%d tasks for today</item>
+        <item quantity="one">%d tarea para hoy</item>
+        <item quantity="other">%d tareas para hoy</item>
     </plurals>
     <plurals name="agenda_overdue">
-        <item quantity="one">%d overdue</item>
-        <item quantity="other">%d overdue</item>
+        <item quantity="one">%d atrasada</item>
+        <item quantity="other">%d atrasadas</item>
     </plurals>
-    <string name="agenda_more">+%d more</string>
+    <string name="agenda_more">+%d más</string>
     <plurals name="routine_steps_count">
-        <item quantity="one">%d step to go</item>
-        <item quantity="other">%d steps to go</item>
+        <item quantity="one">queda %d paso</item>
+        <item quantity="other">quedan %d pasos</item>
     </plurals>
-
-    <!-- Focus -->
     <string name="focus_done_title">Terminó tu sesión de enfoque</string>
     <string name="focus_done_text">Te enfocaste %1$d minutos. Momento de hacer una pausa breve.</string>
     <string name="focus_done_text_task">Estuviste %1$d minutos con «%2$s». Momento de hacer una pausa breve.</string>
-
-    <!-- Launcher shortcuts -->
     <string name="shortcut_add_task_short">Nueva tarea</string>
     <string name="shortcut_add_task_long">Agregar una tarea</string>
     <string name="shortcut_today_short">Hoy</string>
