@@ -77,7 +77,6 @@ fun AboutScreen(nav: AppNavigator) {
     fun open(url: String) {
         if (!context.openWebPage(url)) scope.showMessage(snackbar, noBrowser)
     }
-    val repo = BuildConfig.REPO_URL.trimEnd('/')
 
     SettingsScaffold(title = stringResource(R.string.about_title), onBack = nav::back) { padding ->
         Column(
@@ -124,12 +123,6 @@ fun AboutScreen(nav: AppNavigator) {
                         modifier = Modifier.padding(start = 16.dp),
                     )
                 }
-            }
-
-            SettingsGroup(stringResource(R.string.about_project)) {
-                LinkRow(Icons.Outlined.Code, stringResource(R.string.about_source), repo) { open(repo) }
-                LinkRow(Icons.Outlined.NewReleases, stringResource(R.string.about_releases), "$repo/releases") { open("$repo/releases") }
-                LinkRow(Icons.Outlined.BugReport, stringResource(R.string.about_issues), "$repo/issues") { open("$repo/issues") }
             }
 
             SettingsGroup(stringResource(R.string.about_license_title)) {
