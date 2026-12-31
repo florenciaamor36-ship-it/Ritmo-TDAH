@@ -28,7 +28,7 @@ enum class DockSide { LEFT, RIGHT }
 data class Settings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val amoledBlack: Boolean = false,
-    val dynamicColor: Boolean = true,
+    val dynamicColor: Boolean = false,
     val accent: Accent = Accent.FERN,
     val userName: String = "",
     /** Time used for reminders on tasks that have a date but no time, minutes after midnight. */
