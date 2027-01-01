@@ -23,6 +23,7 @@ import androidx.compose.material.icons.outlined.ExpandMore
 import androidx.compose.material.icons.outlined.FavoriteBorder
 import androidx.compose.material.icons.outlined.Lightbulb
 import androidx.compose.material.icons.outlined.OpenInNew
+import androidx.compose.material.icons.outlined.EditNote
 import androidx.compose.material.icons.outlined.SelfImprovement
 import androidx.compose.material.icons.outlined.TaskAlt
 import androidx.compose.material3.AssistChip
@@ -158,6 +159,7 @@ fun EducationScreen(nav: AppNavigator) {
                             Text(stringResource(R.string.learn_visit_title), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, modifier = Modifier.padding(start = 10.dp))
                         }
                         Text(stringResource(R.string.learn_visit_body), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(top = 10.dp))
+                        AssistChip(onClick = nav::openConsultationPrep, label = { Text(stringResource(R.string.learn_prep_visit_button)) }, leadingIcon = { Icon(Icons.Outlined.EditNote, contentDescription = null) })
                         AssistChip(onClick = { uriHandler.openUri("https://www.nice.org.uk/guidance/ng87") }, label = { Text(stringResource(R.string.learn_source_nice)) }, leadingIcon = { Icon(Icons.Outlined.OpenInNew, contentDescription = null) })
                         AssistChip(onClick = { uriHandler.openUri("https://pubmed.ncbi.nlm.nih.gov/33506485/") }, label = { Text(stringResource(R.string.learn_source_scandar)) }, leadingIcon = { Icon(Icons.Outlined.OpenInNew, contentDescription = null) })
                         AssistChip(onClick = { uriHandler.openUri("https://www.nimh.nih.gov/sites/default/files/documents/health/publications/adhd-in-adults-four-things-to-know.pdf") }, label = { Text(stringResource(R.string.learn_source_nimh)) }, leadingIcon = { Icon(Icons.Outlined.OpenInNew, contentDescription = null) })
