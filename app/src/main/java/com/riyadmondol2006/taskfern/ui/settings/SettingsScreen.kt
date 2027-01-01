@@ -33,6 +33,7 @@ import androidx.compose.material.icons.outlined.AccessAlarm
 import androidx.compose.material.icons.outlined.Archive
 import androidx.compose.material.icons.outlined.BatterySaver
 import androidx.compose.material.icons.outlined.Badge
+import androidx.compose.material.icons.outlined.Book
 import androidx.compose.material.icons.outlined.Check
 import androidx.compose.material.icons.outlined.Bedtime
 import androidx.compose.material.icons.outlined.CheckCircle
@@ -602,6 +603,7 @@ fun SettingsScreen(nav: AppNavigator) {
             // ---- More ------------------------------------------------------------------------------------------------
             item {
                 SettingsGroup(stringResource(R.string.settings_section_more)) {
+                    NavRow(Icons.Outlined.Book, stringResource(R.string.learn_title), stringResource(R.string.learn_settings_summary)) { nav.openEducation() }
                     NavRow(Icons.Outlined.Insights, stringResource(R.string.insights_title), stringResource(R.string.settings_insights_summary)) { nav.openInsights() }
                     NavRow(Icons.Outlined.Timer, stringResource(R.string.focus_title), stringResource(R.string.settings_focus_summary)) { nav.openFocus(0) }
                     NavRow(Icons.Outlined.Info, stringResource(R.string.about_title), stringResource(R.string.settings_about_summary)) { nav.openAbout() }
