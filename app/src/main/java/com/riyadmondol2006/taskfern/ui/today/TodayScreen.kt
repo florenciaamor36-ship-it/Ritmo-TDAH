@@ -48,6 +48,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -94,8 +95,13 @@ fun TodayScreen(nav: AppNavigator) {
     TaskEventsEffect(vm)
 
     var notificationsAllowed by remember { mutableStateOf(true) }
+    val questionnairePrefs = remember(context) { context.getSharedPreferences("learning_practice", android.content.Context.MODE_PRIVATE) }
+    var asrsScore by remember { mutableIntStateOf(questionnairePrefs.getInt("score_ASRS", -1)) }
+    var wursScore by remember { mutableIntStateOf(questionnairePrefs.getInt("score_WURS", -1)) }
     LifecycleResumeEffect(Unit) {
         notificationsAllowed = Notifications.canPost(context)
+        asrsScore = questionnairePrefs.getInt("score_ASRS", -1)
+        wursScore = questionnairePrefs.getInt("score_WURS", -1)
         vm.refreshDay()
         onPauseOrDispose {}
     }
@@ -151,7 +157,7 @@ fun TodayScreen(nav: AppNavigator) {
             verticalArrangement = Arrangement.spacedBy(6.dp),
             modifier = Modifier.fillMaxSize(),
         ) {
-            item(key = "header") { TodayHeader(state) }
+            item(key = "header") { TodayHeader(state, asrsScore, wursScore, nav::openEducation) }
 
             if (!notificationsAllowed && state.hasReminders) {
                 item(key = "notif-banner") {
@@ -283,30 +289,32 @@ private fun TodayTask(row: TaskRow, vm: TodayViewModel, nav: AppNavigator, selec
 }
 
 @Composable
-private fun TodayHeader(state: TodayState) {
+private fun TodayHeader(state: TodayState, asrsScore: Int, wursScore: Int, onOpenAssessments: () -> Unit) {
     val context = LocalContext.current
-    val hour = remember(state.date) { LocalTime.now().hour }
+    var hour by remember { mutableIntStateOf(LocalTime.now().hour) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            kotlinx.coroutines.delay(60_000)
+            hour = LocalTime.now().hour
+        }
+    }
     val greeting = stringResource(
         when (hour) {
             in 5..11 -> R.string.greeting_morning
             in 12..17 -> R.string.greeting_afternoon
-            in 18..22 -> R.string.greeting_evening
+            in 18..21 -> R.string.greeting_evening
             else -> R.string.greeting_night
         },
     )
     val total = state.remaining + state.completedToday.size
     val progress by animateFloatAsState(if (total == 0) 0f else state.completedToday.size.toFloat() / total, label = "progress")
     Column(Modifier.padding(horizontal = 8.dp).padding(top = 4.dp, bottom = 8.dp)) {
-        Text(
-            if (state.userName.isNotBlank()) "$greeting, ${state.userName}" else greeting,
-            style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.primary,
-        )
-        Text(
-            Formatters.longDate(state.date),
-            style = MaterialTheme.typography.headlineLarge,
-            modifier = Modifier.semantics { heading() },
-        )
+        Text(greeting, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+        if (state.userName.isNotBlank()) {
+            Text(state.userName, style = MaterialTheme.typography.headlineLarge, color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.semantics { heading() })
+        }
+        Text(Formatters.longDate(state.date), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(6.dp))
         Text(
             stringResource(R.string.today_hero_subtitle),
@@ -358,6 +366,18 @@ private fun TodayHeader(state: TodayState) {
                             Text(parts.joinToString(" · "), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.82f))
                         }
                     }
+                }
+            }
+        }
+        if (asrsScore >= 0 || wursScore >= 0) {
+            Spacer(Modifier.height(12.dp))
+            Card(onClick = onOpenAssessments, modifier = Modifier.fillMaxWidth(), shape = MaterialTheme.shapes.large,
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer)) {
+                Column(Modifier.padding(16.dp)) {
+                    Text("Tus cuestionarios", style = MaterialTheme.typography.titleMedium)
+                    if (asrsScore >= 0) Text("ASRS · Parte A: $asrsScore de 6 respuestas de cribado", style = MaterialTheme.typography.bodyMedium)
+                    if (wursScore >= 0) Text("WURS-25 · puntaje bruto: $wursScore/100", style = MaterialTheme.typography.bodyMedium)
+                    Text("No es un diagnóstico. Tocá para ver los resultados.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         }
