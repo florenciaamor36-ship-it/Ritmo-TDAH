@@ -8,17 +8,14 @@ import android.content.Context
 import android.content.Intent
 import android.content.res.Configuration
 import android.graphics.PixelFormat
-import android.os.Build
 import android.os.Bundle
 import android.provider.Settings
 import android.util.Log
 import android.view.Gravity
 import android.view.WindowManager
-import androidx.compose.ui.graphics.toArgb
 import com.riyadmondol2006.taskfern.data.prefs.DockSide
 import com.riyadmondol2006.taskfern.data.prefs.SettingsRepository
 import com.riyadmondol2006.taskfern.ui.dock.DockPanelActivity
-import com.riyadmondol2006.taskfern.ui.theme.seed
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -70,12 +67,8 @@ class EdgeDock(private val app: Application, private val settings: SettingsRepos
         })
         scope.launch(Dispatchers.Main) {
             settings.settings.map { s ->
-                val color = if (s.dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                    app.getColor(android.R.color.system_accent1_600)
-                } else {
-                    s.accent.seed().toArgb()
-                }
-                Config(s.dockEnabled, s.dockSide, s.dockPosition, color)
+                // The edge tab is deliberately pink regardless of wallpaper-driven dynamic colours.
+                Config(s.dockEnabled, s.dockSide, s.dockPosition, PINK)
             }.distinctUntilChanged().collect {
                 config = it
                 sync()
@@ -96,17 +89,40 @@ class EdgeDock(private val app: Application, private val settings: SettingsRepos
 
     private fun place(c: Config) {
         val current = handle
-        val view = current ?: DockHandleView(app, onOpen = ::openPanel, onMoved = ::moveTo)
+        if (current == null) {
+            addFresh(c)
+            return
+        }
+        current.look(c.side, c.color)
+        try {
+            // The WindowManager can invalidate an overlay after another app or the system changes its window state.
+            // If updating the old view fails, replace it immediately rather than leaving the dock missing until the
+            // next Activity/configuration event.
+            windows.updateViewLayout(current, params(c))
+        } catch (e: RuntimeException) {
+            Log.w(TAG, "Replacing a stale dock handle", e)
+            handle = null
+            try {
+                windows.removeView(current)
+            } catch (_: IllegalArgumentException) {
+                // The system already detached the stale view.
+            } catch (removeError: RuntimeException) {
+                Log.w(TAG, "Could not remove stale dock handle", removeError)
+            }
+            addFresh(c)
+        }
+    }
+
+    private fun addFresh(c: Config) {
+        val view = DockHandleView(app, onOpen = ::openPanel, onMoved = ::moveTo)
         view.look(c.side, c.color)
         try {
-            // [handle] decides, not isAttachedToWindow: that stays false for a moment after addView, and adding the
-            // view again in that moment would leave a tab on the screen that nothing removes any more.
-            if (current != null) windows.updateViewLayout(view, params(c)) else windows.addView(view, params(c))
+            windows.addView(view, params(c))
             handle = view
         } catch (e: RuntimeException) {
-            // BadTokenException when the permission was taken away a moment ago, or a window limit on some phones.
-            Log.w(TAG, "The dock handle cannot be shown", e)
-            if (current != null) remove()
+            // Overlay permission may have been revoked or the system may be limiting windows. The next sync retries.
+            handle = null
+            Log.w(TAG, "The dock handle cannot be shown; it will retry on the next lifecycle sync", e)
         }
     }
 
@@ -152,6 +168,7 @@ class EdgeDock(private val app: Application, private val settings: SettingsRepos
 
     companion object {
         private const val TAG = "TaskfernDock"
+        private const val PINK = 0xFFE64FAE.toInt()
 
         /** Whether the user allowed "Display over other apps". */
         fun canShow(context: Context): Boolean = Settings.canDrawOverlays(context)
