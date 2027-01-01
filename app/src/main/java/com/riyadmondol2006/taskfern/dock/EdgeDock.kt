@@ -8,6 +8,8 @@ import android.content.Context
 import android.content.Intent
 import android.content.res.Configuration
 import android.graphics.PixelFormat
+import android.os.Handler
+import android.os.Looper
 import android.os.Bundle
 import android.provider.Settings
 import android.util.Log
@@ -36,6 +38,8 @@ class EdgeDock(private val app: Application, private val settings: SettingsRepos
     private data class Config(val enabled: Boolean, val side: DockSide, val position: Int, val color: Int)
 
     private val windows = app.getSystemService(WindowManager::class.java)
+    private val mainHandler = Handler(Looper.getMainLooper())
+    private val retryShow = Runnable { sync() }
     private var config: Config? = null
     private var handle: DockHandleView? = null
     private val visibleActivities = HashSet<Activity>()
@@ -99,6 +103,7 @@ class EdgeDock(private val app: Application, private val settings: SettingsRepos
             // If updating the old view fails, replace it immediately rather than leaving the dock missing until the
             // next Activity/configuration event.
             windows.updateViewLayout(current, params(c))
+            mainHandler.removeCallbacks(retryShow)
         } catch (e: RuntimeException) {
             Log.w(TAG, "Replacing a stale dock handle", e)
             handle = null
@@ -119,14 +124,20 @@ class EdgeDock(private val app: Application, private val settings: SettingsRepos
         try {
             windows.addView(view, params(c))
             handle = view
+            mainHandler.removeCallbacks(retryShow)
         } catch (e: RuntimeException) {
             // Overlay permission may have been revoked or the system may be limiting windows. The next sync retries.
             handle = null
-            Log.w(TAG, "The dock handle cannot be shown; it will retry on the next lifecycle sync", e)
+            Log.w(TAG, "The dock handle cannot be shown; scheduling a recovery attempt", e)
+            if (c.enabled && visibleActivities.isEmpty() && canShow(app) && !isPhoneLandscape()) {
+                mainHandler.removeCallbacks(retryShow)
+                mainHandler.postDelayed(retryShow, RETRY_DELAY_MS)
+            }
         }
     }
 
     private fun remove() {
+        mainHandler.removeCallbacks(retryShow)
         val view = handle ?: return
         handle = null
         try {
@@ -169,6 +180,7 @@ class EdgeDock(private val app: Application, private val settings: SettingsRepos
     companion object {
         private const val TAG = "TaskfernDock"
         private const val PINK = 0xFFE64FAE.toInt()
+        private const val RETRY_DELAY_MS = 2_000L
 
         /** Whether the user allowed "Display over other apps". */
         fun canShow(context: Context): Boolean = Settings.canDrawOverlays(context)
