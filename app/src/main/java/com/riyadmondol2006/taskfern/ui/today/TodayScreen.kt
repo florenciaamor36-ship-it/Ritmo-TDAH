@@ -369,16 +369,15 @@ private fun TodayHeader(state: TodayState, asrsScore: Int, wursScore: Int, onOpe
                 }
             }
         }
-        if (asrsScore >= 0 || wursScore >= 0) {
-            Spacer(Modifier.height(12.dp))
-            Card(onClick = onOpenAssessments, modifier = Modifier.fillMaxWidth(), shape = MaterialTheme.shapes.large,
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer)) {
-                Column(Modifier.padding(16.dp)) {
-                    Text("Tus cuestionarios", style = MaterialTheme.typography.titleMedium)
-                    if (asrsScore >= 0) Text("ASRS · Parte A: $asrsScore de 6 respuestas de cribado", style = MaterialTheme.typography.bodyMedium)
-                    if (wursScore >= 0) Text("WURS-25 · puntaje bruto: $wursScore/100", style = MaterialTheme.typography.bodyMedium)
-                    Text("No es un diagnóstico. Tocá para ver los resultados.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                }
+        Spacer(Modifier.height(12.dp))
+        Card(onClick = onOpenAssessments, modifier = Modifier.fillMaxWidth(), shape = MaterialTheme.shapes.large,
+            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer)) {
+            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text("Contenido y cuestionarios", style = MaterialTheme.typography.titleMedium)
+                Text("Abrir biblioteca educativa, ejercicios, ASRS y WURS", style = MaterialTheme.typography.bodyMedium)
+                if (asrsScore >= 0) Text("ASRS · Parte A: $asrsScore de 6 respuestas de cribado", style = MaterialTheme.typography.bodyMedium)
+                if (wursScore >= 0) Text("WURS-25 · puntaje bruto: $wursScore/100", style = MaterialTheme.typography.bodyMedium)
+                Text("Los cuestionarios son herramientas de tamizaje, no un diagnóstico.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
     }
