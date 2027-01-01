@@ -57,6 +57,7 @@ import com.riyadmondol2006.taskfern.R
 import com.riyadmondol2006.taskfern.ui.calendar.CalendarScreen
 import com.riyadmondol2006.taskfern.ui.common.LocalSnackbarHost
 import com.riyadmondol2006.taskfern.ui.editor.TaskEditorScreen
+import com.riyadmondol2006.taskfern.ui.education.EducationScreen
 import com.riyadmondol2006.taskfern.ui.focus.FocusScreen
 import com.riyadmondol2006.taskfern.ui.quickadd.QuickAddDefaults
 import com.riyadmondol2006.taskfern.ui.quickadd.QuickAddSheet
@@ -110,6 +111,7 @@ private class NavControllerNavigator(
     override fun openBackup() = nav.navigate(Route.Backup) { launchSingleTop = true }
     override fun openTemplates() = nav.navigate(Route.Templates) { launchSingleTop = true }
     override fun openInsights() = nav.navigate(Route.Insights) { launchSingleTop = true }
+    override fun openEducation() = nav.navigate(Route.Education) { launchSingleTop = true }
     override fun openFocus(taskId: Long) = nav.navigate(Route.Focus(taskId)) { launchSingleTop = true }
     override fun openAbout() = nav.navigate(Route.About) { launchSingleTop = true }
     override fun quickAdd(listId: Long?, dueToday: Boolean, dueDate: java.time.LocalDate?) =
@@ -249,6 +251,7 @@ private fun TaskfernNavHost(nav: NavHostController, navigator: AppNavigator) {
         composable<Route.Backup> { BackupScreen(navigator) }
         composable<Route.Templates> { TemplatesScreen(navigator) }
         composable<Route.Insights> { InsightsScreen(navigator) }
+        composable<Route.Education> { EducationScreen(navigator) }
         composable<Route.Focus> { FocusScreen(navigator, it.toRoute<Route.Focus>().taskId) }
         composable<Route.About> { AboutScreen(navigator) }
     }
