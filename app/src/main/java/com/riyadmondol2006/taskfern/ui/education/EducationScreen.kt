@@ -152,6 +152,34 @@ fun EducationScreen(nav: AppNavigator) {
                 }
             }
             item {
+                Text("Cuestionarios · material para revisión", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 8.dp))
+                Text(
+                    "Dejo accesibles los formularios originales y los estudios de validación para que revises la versión, traducción y puntuación antes de habilitar cualquier prueba. En esta etapa no se responde ni se calcula un resultado dentro de la app.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            item {
+                Card(shape = MaterialTheme.shapes.extraLarge, colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)) {
+                    Column(Modifier.fillMaxWidth().padding(18.dp)) {
+                        Text("ASRS v1.1 · síntomas actuales", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+                        Text("Formulario original en inglés; no lo traduzco ni puntúo todavía. El texto de APA indica uso gratuito sin permiso formal, pero la versión española/argentina y su corte deben confirmarse en revisión.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
+                        AssistChip(onClick = { uriHandler.openUri("https://www.apaservices.org/practice/reimbursement/health-registry/self-reporting-sympton-scale.pdf") }, label = { Text("Abrir formulario ASRS") }, leadingIcon = { Icon(Icons.Outlined.OpenInNew, contentDescription = null) })
+                        AssistChip(onClick = { uriHandler.openUri("https://pubmed.ncbi.nlm.nih.gov/19396760/") }, label = { Text("Validación española") }, leadingIcon = { Icon(Icons.Outlined.OpenInNew, contentDescription = null) })
+                    }
+                }
+            }
+            item {
+                Card(shape = MaterialTheme.shapes.extraLarge, colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)) {
+                    Column(Modifier.fillMaxWidth().padding(18.dp)) {
+                        Text("WURS-25 · recuerdos de infancia", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+                        Text("Formulario original en inglés de CADDRA. Lo dejo como fuente externa para revisión, sin copiarlo ni administrarlo dentro de la app hasta confirmar el permiso de redistribución y la versión argentina.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
+                        AssistChip(onClick = { uriHandler.openUri("https://adhdtreat.caddra.ca/wp-content/uploads/2025/02/Wender-Utah-Rating-Scale-25-WURS-25.pdf") }, label = { Text("Abrir formulario WURS") }, leadingIcon = { Icon(Icons.Outlined.OpenInNew, contentDescription = null) })
+                        AssistChip(onClick = { uriHandler.openUri("https://pubmed.ncbi.nlm.nih.gov/33506485/") }, label = { Text("Validación argentina") }, leadingIcon = { Icon(Icons.Outlined.OpenInNew, contentDescription = null) })
+                    }
+                }
+            }
+            item {
                 Card(shape = MaterialTheme.shapes.extraLarge, colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh)) {
                     Column(Modifier.fillMaxWidth().padding(18.dp)) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
