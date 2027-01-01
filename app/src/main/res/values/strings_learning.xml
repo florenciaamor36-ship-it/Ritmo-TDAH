@@ -60,5 +60,5 @@ También pueden ser útiles apoyos ambientales, estrategias de organización o a
     <string name="prep_answer_hint">Anotá unas palabras o un ejemplo concreto…</string>
     <string name="prep_save">Guardar notas en este teléfono</string>
     <string name="prep_saved_local">Guardado solo en este dispositivo.</string>
-    <string name="prep_privacy_note">No se envía ni sincroniza. Podés borrar o cambiar estas notas desde esta pantalla. No reemplaza una consulta profesional.</string>
+    <string name="prep_privacy_note">No se envía ni sincroniza. Podés cambiar estas notas desde esta pantalla. No reemplaza una consulta profesional.</string>
 </resources>
