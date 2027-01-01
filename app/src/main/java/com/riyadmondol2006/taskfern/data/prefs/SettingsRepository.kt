@@ -61,7 +61,7 @@ data class Settings(
     /** Task reminders open today's list over the lock screen instead of only posting a notification. */
     val fullScreenReminders: Boolean = false,
     /** The small handle at the screen edge that opens today's tasks over other apps. */
-    val dockEnabled: Boolean = false,
+    val dockEnabled: Boolean = true,
     val dockSide: DockSide = DockSide.RIGHT,
     /** Where the handle sits, in thousandths of the free height from the top. */
     val dockPosition: Int = 350,
