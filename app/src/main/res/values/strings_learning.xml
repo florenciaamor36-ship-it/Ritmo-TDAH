@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_title">Aprender sobre TDAH</string>
+    <string name="learn_intro_title">Una guía para entenderte mejor</string>
+    <string name="learn_intro_body">Material educativo para adultos, en módulos cortos y con ideas prácticas. No reemplaza una evaluación ni atención profesional. Tus ejercicios se guardan solo en este teléfono.</string>
+    <string name="learn_offline_badge">Disponible sin conexión</string>
+    <string name="learn_modules_heading">Biblioteca para adultos</string>
+    <string name="learn_practice_heading">Probá una herramienta cotidiana</string>
+    <string name="learn_practice_disclaimer">Son ejercicios de organización y autocuidado, no pruebas psicológicas ni miden tu nivel de TDAH. Probá uno y quedate con lo que te sirva.</string>
+    <string name="learn_practice_one">Elegí una tarea pequeña y escribí solo el primer paso que podrías hacer en menos de 5 minutos.</string>
+    <string name="learn_practice_two">Anotá una cosa que suele distraerte y una modificación concreta del entorno para reducirla hoy.</string>
+    <string name="learn_practice_three">Reservá una pausa breve en tu próxima actividad y anotá qué señal te va a recordar hacerla.</string>
+    <string name="learn_try">Marcar</string>
+    <string name="learn_done">Hecho</string>
+    <string name="learn_visit_title">Preparar una consulta</string>
+    <string name="learn_visit_body">Si estas dificultades te preocupan, anotá ejemplos concretos de distintos ámbitos, desde cuándo ocurren y cómo afectan tu vida. Un profesional habilitado puede evaluar TDAH y otras causas posibles.</string>
+    <string name="learn_source_nice">Guía NICE NG87</string>
+    <string name="learn_source_scandar">Estudio argentino (PubMed)</string>
+    <string name="learn_source_nimh">Guía NIMH para adultos</string>
+    <string name="learn_references_note">Fuentes consultadas: NICE NG87 (revisada 24/11/2026); NIMH, ADHD in Adults: 4 Things to Know (2024); Scandar MG, Rev Neurol. 2021;72(3):77–84. Fecha de revisión del material: enero de 2027.</string>
+    <string name="learn_module_basics_title">TDAH: una mirada general</string>
+    <string name="learn_module_basics_body">El TDAH es una condición del neurodesarrollo vinculada a un patrón persistente de inatención y/o hiperactividad e impulsividad que puede interferir con el funcionamiento. No se define por una distracción ocasional, por falta de voluntad ni por un puntaje aislado. En una evaluación se consideran historia, duración, contextos, impacto y explicaciones alternativas.
+
+Puede afectar de maneras distintas a cada persona y combinarse con fortalezas, estrategias y necesidades diferentes. Esta guía ofrece orientación educativa, no determina si vos tenés TDAH.</string>
+    <string name="learn_module_basics_action">Para pensar: ¿qué dificultad concreta querés entender mejor y en qué situación aparece?</string>
+    <string name="learn_module_adults_title">Cómo puede verse en la adultez</string>
+    <string name="learn_module_adults_body">En la adultez las dificultades pueden aparecer al organizar pasos, recordar compromisos, empezar o cerrar tareas, regular la atención o manejar inquietud e impulsos. El contexto importa: demandas, sueño, estrés, salud y apoyos pueden cambiar cuánto se nota.
+
+Para una evaluación profesional importa explorar si hay un patrón de larga data, si afecta más de un ámbito y si ya existían señales en la infancia. Tener algunos rasgos comunes no alcanza para diagnosticar.</string>
+    <string name="learn_module_adults_action">Ejercicio: anotá un ejemplo del trabajo/estudio y otro de casa o vínculos, con su impacto práctico.</string>
+    <string name="learn_module_assessment_title">Qué incluye una evaluación</string>
+    <string name="learn_module_assessment_body">Una evaluación diagnóstica no consiste en completar un test solamente. Las guías recomiendan una entrevista clínica adecuada, historia del desarrollo y funcionamiento en distintos ámbitos; pueden considerarse registros o información adicional, y deben revisarse otras condiciones que podrían explicar síntomas. Las escalas de autoinforme pueden aportar información, pero no sustituyen el juicio clínico.
+
+Un tamizaje sugiere si conviene conversar con un profesional: no confirma ni descarta por sí solo el diagnóstico.</string>
+    <string name="learn_module_assessment_action">Prepará una lista de ejemplos, apoyos que te sirven, dificultades actuales y preguntas para llevar a consulta.</string>
+    <string name="learn_module_daily_title">Hacer las tareas más abordables</string>
+    <string name="learn_module_daily_body">Cuando una actividad se siente enorme, probá convertirla en una acción visible y pequeña. Dejá a mano lo que necesitás, quitá un obstáculo del entorno y usá una señal externa —alarma, lista o ubicación fija— si te ayuda. Una estructura amable puede hacer más fácil retomar; no hace falta hacerlo perfecto ni completar todo de una vez.
+
+Estas son estrategias generales de organización, no un tratamiento individual ni una promesa de que funcionen para todo el mundo.</string>
+    <string name="learn_module_daily_action">Elegí una tarea; convertí “hacerla” en el siguiente paso físico y concreto.</string>
+    <string name="learn_module_overwhelm_title">Estrés, emociones y descanso</string>
+    <string name="learn_module_overwhelm_body">El agotamiento, la frustración o la vergüenza pueden acompañar dificultades cotidianas, pero no prueban por sí mismos que haya TDAH. Sueño insuficiente, ansiedad, depresión, estrés y condiciones médicas también pueden afectar atención y energía. Conviene contarle a un profesional qué cambió, desde cuándo y qué otros síntomas aparecen.
+
+Si una estrategia no te ayuda, no es un fracaso personal: ajustala, pedí apoyo o probá otra. Si sentís que estás en peligro o no podés mantenerte a salvo, buscá ayuda urgente local.</string>
+    <string name="learn_module_overwhelm_action">Chequeo amable: ¿necesitás bajar una demanda, descansar o pedir ayuda concreta hoy?</string>
+    <string name="learn_module_care_title">Tratamiento y apoyos</string>
+    <string name="learn_module_care_body">Las guías clínicas plantean opciones de apoyo y tratamiento que dependen de la evaluación y preferencias de la persona. Un profesional puede conversar sobre beneficios, riesgos, objetivos y seguimiento; no empieces, cambies ni suspendas medicación por lo que diga esta app.
+
+También pueden ser útiles apoyos ambientales, estrategias de organización o ajustes en estudio y trabajo, según la situación. Lo apropiado se decide con la persona y el equipo tratante.</string>
+    <string name="learn_module_care_action">Anotá qué cambio concreto te gustaría conseguir y cómo notarías que el apoyo te resulta útil.</string>
+</resources>
