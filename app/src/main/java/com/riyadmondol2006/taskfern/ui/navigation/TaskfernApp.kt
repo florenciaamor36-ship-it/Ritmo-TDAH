@@ -38,6 +38,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material3.adaptive.navigationsuite.NavigationSuiteType
@@ -55,7 +56,6 @@ import androidx.navigation.toRoute
 import com.riyadmondol2006.taskfern.R
 import com.riyadmondol2006.taskfern.ui.calendar.CalendarScreen
 import com.riyadmondol2006.taskfern.ui.common.LocalSnackbarHost
-import com.riyadmondol2006.taskfern.ui.common.NotificationWelcomePrompt
 import com.riyadmondol2006.taskfern.ui.editor.TaskEditorScreen
 import com.riyadmondol2006.taskfern.ui.focus.FocusScreen
 import com.riyadmondol2006.taskfern.ui.quickadd.QuickAddDefaults
@@ -67,6 +67,7 @@ import com.riyadmondol2006.taskfern.ui.settings.AboutScreen
 import com.riyadmondol2006.taskfern.ui.settings.BackupScreen
 import com.riyadmondol2006.taskfern.ui.settings.InsightsScreen
 import com.riyadmondol2006.taskfern.ui.settings.SettingsScreen
+import com.riyadmondol2006.taskfern.ui.settings.SetupWizard
 import com.riyadmondol2006.taskfern.ui.settings.TemplatesScreen
 import com.riyadmondol2006.taskfern.ui.shopping.ShoppingHomeScreen
 import com.riyadmondol2006.taskfern.ui.shopping.ShoppingListScreen
@@ -149,6 +150,11 @@ fun handleDeepLink(uri: Uri, navigator: AppNavigator, switchTab: (Route) -> Unit
 @Composable
 fun TaskfernAppRoot(pendingDeepLink: Uri?, onDeepLinkHandled: () -> Unit) {
     val nav = rememberNavController()
+    val context = LocalContext.current
+    var setupCompleted by rememberSaveable {
+        mutableStateOf(context.getSharedPreferences("ritmo_guided_setup", android.content.Context.MODE_PRIVATE)
+            .getBoolean("completed_v1", false))
+    }
     val snackbar = remember { SnackbarHostState() }
     var quickAdd by rememberSaveable(stateSaver = QuickAddDefaults.Saver) { mutableStateOf<QuickAddDefaults?>(null) }
     val navigator = remember(nav) { NavControllerNavigator(nav) { quickAdd = it } }
@@ -165,6 +171,9 @@ fun TaskfernAppRoot(pendingDeepLink: Uri?, onDeepLinkHandled: () -> Unit) {
     val isTopLevel = topLevels.any { t -> destination?.hierarchy?.any { it.hasRoute(t.routeClass) } == true }
 
     CompositionLocalProvider(LocalSnackbarHost provides snackbar) {
+        if (!setupCompleted) {
+            SetupWizard(onFinished = { setupCompleted = true })
+        } else {
         NavigationSuiteScaffold(
             navigationSuiteItems = {
                 topLevels.forEach { item ->
@@ -209,10 +218,9 @@ fun TaskfernAppRoot(pendingDeepLink: Uri?, onDeepLinkHandled: () -> Unit) {
         quickAdd?.let { defaults ->
             QuickAddSheet(defaults = defaults, onDismiss = { quickAdd = null })
         }
-        // Explain and request the notification runtime permission on first open (Android 13+).
-        NotificationWelcomePrompt()
         // Update question and popup, above every screen.
         UpdatePrompts()
+        }
     }
 }
 
