@@ -40,8 +40,9 @@ jobs:
         run: ./gradlew :app:testDebugUnitTest --stacktrace
       - name: Android Lint
         run: ./gradlew :app:lintDebug --stacktrace
-      - name: Offline manifest check and builds
-        run: ./gradlew :app:verifyOfflineManifestDebug :app:verifyOfflineManifestRelease :app:assembleDebug :app:assembleRelease :app:assembleDebugAndroidTest --stacktrace
+      # Temporary content-validation gate: run tests and lint, but do not assemble or publish an APK.
+      - name: Offline manifest checks
+        run: ./gradlew :app:verifyOfflineManifestDebug :app:verifyOfflineManifestRelease --stacktrace
       - name: Upload reports
         if: always()
         uses: actions/upload-artifact@v7
@@ -52,9 +53,3 @@ jobs:
             app/build/test-results/
           if-no-files-found: ignore
           retention-days: 14
-      - name: Upload the debug APK
-        uses: actions/upload-artifact@v7
-        with:
-          name: taskfern-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
-          retention-days: 7
