@@ -82,7 +82,7 @@
     <string name="settings_focus_length">Duración predeterminada de la sesión</string>
     <string name="settings_section_dock">Pestaña lateral</string>
     <string name="settings_dock">Mostrar pestaña lateral</string>
-    <string name="settings_dock_summary">Una pestaña pequeña al costado. Tocala desde la pantalla de inicio o cualquier app para ver las tareas de hoy, marcarlas o agregar una.</string>
+    <string name="settings_dock_summary">La pestaña rosa queda activa fuera de Ritmo. Si Android la retira, la app intenta recuperarla al volver a activarse.</string>
     <string name="settings_dock_permission">Mostrar sobre otras apps</string>
     <string name="settings_dock_permission_summary">Android necesita tu permiso para mostrar la pestaña. Elegí Ritmo TDAH en la lista y activalo. La app solo dibuja la pestaña; no lee el contenido de otras apps.</string>
     <string name="settings_dock_side">Lado de la pantalla</string>
@@ -191,13 +191,13 @@
     <string name="setup_focus_title">Duración del temporizador de enfoque</string>
     <string name="setup_focus_body">Establece 25 minutos como duración inicial de una sesión de enfoque. Podés elegir otro tiempo cada vez que lo necesites.</string>
     <string name="setup_dock_title">Acceso rápido sobre otras apps</string>
-    <string name="setup_dock_body">La pestaña lateral permite ver tareas de hoy desde otras apps. Android pide permiso de mostrar sobre otras aplicaciones. Es opcional; podés no concederlo.</string>
+    <string name="setup_dock_body">La pestaña rosa abre tus tareas de hoy sobre otras apps y queda activa para que no tengas que prenderla cada vez. Android te va a pedir permiso para mostrarla; si no lo concedés, no aparecerá hasta que lo actives en Ajustes.</string>
     <string name="setup_automation_title">Permitir que otras apps agreguen tareas</string>
     <string name="setup_automation_body">Habilita una interfaz local para que apps compatibles creen tareas. No les da acceso para leer, editar o borrar tus tareas.</string>
     <string name="setup_updates_title">Buscar nuevas versiones</string>
     <string name="setup_updates_body">Permite consultar una vez al día si hay una versión nueva. La consulta no envía tus tareas ni información personal. También podés buscar manualmente.</string>
     <string name="setup_dock_side_title">Ubicación de la pestaña rápida</string>
-    <string name="setup_dock_side_body">Podés ubicarla del lado izquierdo o derecho de la pantalla y moverla después desde Ajustes. El valor propuesto es el lado izquierdo.</string>
+    <string name="setup_dock_side_body">La pestaña va a quedar del lado derecho, como pediste. Podés moverla hacia arriba o abajo arrastrándola.</string>
     <string name="setup_all_optional">Cada opción es opcional. Podés saltarla y cambiarla más tarde desde Ajustes.</string>
     <string name="learn_settings_summary">Guía offline para adultos, con estrategias cotidianas y fuentes clínicas.</string>
 </resources>
