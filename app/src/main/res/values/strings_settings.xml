@@ -199,4 +199,5 @@
     <string name="setup_dock_side_title">Ubicación de la pestaña rápida</string>
     <string name="setup_dock_side_body">Podés ubicarla del lado izquierdo o derecho de la pantalla y moverla después desde Ajustes. El valor propuesto es el lado izquierdo.</string>
     <string name="setup_all_optional">Cada opción es opcional. Podés saltarla y cambiarla más tarde desde Ajustes.</string>
+    <string name="learn_settings_summary">Guía offline para adultos, con estrategias cotidianas y fuentes clínicas.</string>
 </resources>
