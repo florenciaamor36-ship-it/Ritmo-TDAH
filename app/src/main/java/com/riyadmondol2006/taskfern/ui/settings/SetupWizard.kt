@@ -112,9 +112,12 @@ fun SetupWizard(onFinished: () -> Unit) {
             SetupCard(R.string.setup_shopping_title, R.string.setup_shopping_body, R.string.setup_enable, Icons.Outlined.ShoppingCart) { v, _ -> v.setShowShoppingPrices(true) },
             SetupCard(R.string.setup_currency_title, R.string.setup_currency_body, R.string.setup_use_recommended, Icons.Outlined.CurrencyExchange) { v, _ -> v.setCurrencySymbol("$") },
             SetupCard(R.string.setup_focus_title, R.string.setup_focus_body, R.string.setup_use_recommended, Icons.Outlined.Timer) { v, _ -> v.setFocusMinutes(25) },
-            SetupCard(R.string.setup_dock_side_title, R.string.setup_dock_side_body, R.string.setup_use_recommended, Icons.Outlined.TouchApp) { v, _ -> v.setDockSide(DockSide.LEFT) },
+            SetupCard(R.string.setup_dock_side_title, R.string.setup_dock_side_body, R.string.setup_use_recommended, Icons.Outlined.TouchApp) { v, _ -> v.setDockSide(DockSide.RIGHT) },
             SetupCard(R.string.setup_dock_title, R.string.setup_dock_body, R.string.setup_open_permission, Icons.Outlined.TouchApp) { v, c ->
-                c.openSetupIntent(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:${c.packageName}")))
+                v.setDockEnabled(true)
+                if (!com.riyadmondol2006.taskfern.dock.EdgeDock.canShow(c)) {
+                    c.openSetupIntent(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:${c.packageName}")))
+                }
             },
             SetupCard(R.string.setup_automation_title, R.string.setup_automation_body, R.string.setup_enable, Icons.Outlined.Update) { v, _ -> v.setAutomationEnabled(true) },
             SetupCard(R.string.setup_updates_title, R.string.setup_updates_body, R.string.setup_enable, Icons.Outlined.Update) { v, _ -> v.setUpdateCheck(true) },
