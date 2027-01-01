@@ -40,9 +40,20 @@ jobs:
         run: ./gradlew :app:testDebugUnitTest --stacktrace
       - name: Android Lint
         run: ./gradlew :app:lintDebug --stacktrace
-      # Temporary content-validation gate: run tests and lint, but do not assemble or publish an APK.
+      # Ordinary branch validation never builds or publishes an APK. Only a deliberate manual run can create a debug test APK.
       - name: Offline manifest checks
         run: ./gradlew :app:verifyOfflineManifestDebug :app:verifyOfflineManifestRelease --stacktrace
+      - name: Build debug APK for manual testing
+        if: github.event_name == 'workflow_dispatch'
+        run: ./gradlew :app:assembleDebug --stacktrace
+      - name: Upload debug APK for manual testing
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ritmo-tdah-debug-review
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 7
       - name: Upload reports
         if: always()
         uses: actions/upload-artifact@v7
