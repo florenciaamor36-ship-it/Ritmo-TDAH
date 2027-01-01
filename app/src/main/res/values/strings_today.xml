@@ -3,11 +3,20 @@
     <string name="greeting_morning">Buen día</string>
     <string name="greeting_afternoon">Buenas tardes</string>
     <string name="greeting_evening">Buenas noches</string>
-    <string name="greeting_night">Qué lindo verte despierto</string>
+    <string name="greeting_night">Buenas madrugadas</string>
     <string name="today_summary_clear">Por hoy, ya está todo al día</string>
-    <plurals name="today_summary_left"><item quantity="one">Queda %d tarea</item><item quantity="other">Quedan %d tareas</item></plurals>
-    <plurals name="today_summary_done"><item quantity="one">%d hecha</item><item quantity="other">%d hechas</item></plurals>
-    <plurals name="today_routines_left"><item quantity="one">%d rutina por hacer</item><item quantity="other">%d rutinas por hacer</item></plurals>
+    <plurals name="today_summary_left">
+        <item quantity="one">Queda %d tarea</item>
+        <item quantity="other">Quedan %d tareas</item>
+    </plurals>
+    <plurals name="today_summary_done">
+        <item quantity="one">%d hecha</item>
+        <item quantity="other">%d hechas</item>
+    </plurals>
+    <plurals name="today_routines_left">
+        <item quantity="one">%d rutina por hacer</item>
+        <item quantity="other">%d rutinas por hacer</item>
+    </plurals>
     <string name="today_move_to_today">Pasar a hoy</string>
     <string name="today_empty_title">Hoy está despejado</string>
     <string name="today_empty_message">Podés disfrutar la calma o sumar una tarea con el botón de abajo.</string>
@@ -24,5 +33,8 @@
     <string name="today_hero_subtitle">No hace falta resolver todo ahora. Empezá por lo que sigue.</string>
     <string name="action_expand">Expandir</string>
     <string name="action_collapse">Contraer</string>
-    <plurals name="today_keep_streak"><item quantity="one">Te queda un paso para sostener tu racha de %2$d días</item><item quantity="other">Te quedan %1$d pasos para sostener tu racha de %2$d días</item></plurals>
+    <plurals name="today_keep_streak">
+        <item quantity="one">Te queda un paso para sostener tu racha de %2$d días</item>
+        <item quantity="other">Te quedan %1$d pasos para sostener tu racha de %2$d días</item>
+    </plurals>
 </resources>
